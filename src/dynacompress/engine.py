@@ -2,11 +2,13 @@
 
 from __future__ import annotations
 
+import hashlib
 import os
 import tarfile
 import tempfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from typing import BinaryIO
 
 from .codecs import (
     DEFAULT_IO_CHUNK,
@@ -34,6 +36,26 @@ from .security import (
 from .strategy import CompressionPlan, choose_strategy
 
 
+class _HashingReader:
+    """Single-pass SHA-256 reader wrapper so streaming compression hashes while reading."""
+
+    def __init__(self, raw: BinaryIO) -> None:
+        self._raw = raw
+        self._digest = hashlib.sha256()
+
+    def read(self, size: int = -1) -> bytes:
+        data = self._raw.read(size)
+        if data:
+            self._digest.update(data)
+        return data
+
+    def hexdigest(self) -> str:
+        return self._digest.hexdigest()
+
+    def __getattr__(self, name: str) -> object:
+        return getattr(self._raw, name)
+
+
 def _compress_zstd_parallel_frames(
     src_path: Path,
     dst_path: Path,
@@ -41,10 +63,10 @@ def _compress_zstd_parallel_frames(
     *,
     dict_data: bytes | None,
     overwrite: bool,
-) -> tuple[int, int]:
+) -> tuple[int, int, str]:
     """Compress src into concatenated independent zstd frames using a thread pool.
 
-    Returns (input_bytes_processed, frame_count).
+    Returns (input_bytes_processed, frame_count, sha256_hexdigest).
     """
     codec = get_codec("zstd")
     assert isinstance(codec, ZstdCodec)
@@ -53,6 +75,7 @@ def _compress_zstd_parallel_frames(
 
     total_in = 0
     frame_count = 0
+    digest = hashlib.sha256()
 
     with (
         src_path.open("rb") as fi,
@@ -64,6 +87,7 @@ def _compress_zstd_parallel_frames(
             chunk = fi.read(chunk_size)
             if chunk:
                 total_in += len(chunk)
+                digest.update(chunk)
                 batch.append(chunk)
             if batch and (len(batch) >= workers * 2 or not chunk):
                 futures = [
@@ -82,7 +106,7 @@ def _compress_zstd_parallel_frames(
             if not chunk:
                 break
 
-    return total_in, max(1, frame_count)
+    return total_in, max(1, frame_count), digest.hexdigest()
 
 
 def compress_file(
@@ -129,7 +153,6 @@ def compress_file(
     dst_path = Path(dst) if dst is not None else Path(f"{src_path}{selected_codec.extension}")
     ensure_output_allowed(dst_path, overwrite=overwrite)
 
-    orig_sha = sha256_file(src_path)
     use_parallel = (
         parallel
         and selected_codec.supports_parallel_frames
@@ -139,7 +162,7 @@ def compress_file(
     )
 
     if use_parallel:
-        orig_bytes, frame_count = _compress_zstd_parallel_frames(
+        orig_bytes, frame_count, orig_sha = _compress_zstd_parallel_frames(
             src_path,
             dst_path,
             plan,
@@ -148,14 +171,16 @@ def compress_file(
         )
     else:
         with src_path.open("rb") as fi, atomic_write_bytes(dst_path, overwrite=overwrite) as fo:
+            h_reader = _HashingReader(fi)
             orig_bytes = selected_codec.compress_stream(
-                fi,
+                h_reader,
                 fo,
                 level=plan.level,
                 chunk_size=plan.chunk_size or DEFAULT_IO_CHUNK,
                 threads=plan.threads,
                 dict_data=active_dict,
             )
+            orig_sha = h_reader.hexdigest()
         frame_count = 1
 
     out_bytes = dst_path.stat().st_size
@@ -233,6 +258,27 @@ def decompress_file(
     return dst_path
 
 
+class _HashingSink:
+    """In-memory BinaryIO sink that hashes and counts decompressed bytes without temp files."""
+
+    def __init__(self) -> None:
+        self._digest = hashlib.sha256()
+        self.bytes_written = 0
+
+    def write(self, data: bytes) -> int:
+        mv = memoryview(data)
+        self._digest.update(mv)
+        n = len(mv)
+        self.bytes_written += n
+        return n
+
+    def flush(self) -> None:
+        pass
+
+    def hexdigest(self) -> str:
+        return self._digest.hexdigest()
+
+
 def verify_manifest(
     manifest_file: str | Path,
     *,
@@ -240,7 +286,7 @@ def verify_manifest(
     max_output_bytes: int = DEFAULT_MAX_OUTPUT_BYTES,
     max_ratio: float = DEFAULT_MAX_RATIO,
 ) -> bool:
-    """Round-trip decompress manifest.output into a temp file and verify SHA-256 & byte size."""
+    """Round-trip decompress manifest.output in streaming memory and verify SHA-256 & byte size."""
     man = load_manifest(manifest_file)
     artifact = Path(man.output)
     if not artifact.is_file():
@@ -258,33 +304,40 @@ def verify_manifest(
             f"(sha256={man.dict_sha256[:12]}...) to verify."
         )
 
-    fd, tmp_name = tempfile.mkstemp(prefix=".dfc_verify_", suffix=".tmp")
-    os.close(fd)
-    tmp_path = Path(tmp_name)
-    try:
-        decompress_file(
-            artifact,
-            tmp_path,
-            codec=man.codec,
-            dict_path=dict_path,
-            expected_dict_sha256=man.dict_sha256,
-            overwrite=True,
-            max_output_bytes=max_output_bytes,
-            max_ratio=max_ratio,
+    dict_bytes: bytes | None = None
+    if dict_path is not None:
+        dict_bytes, _did, _dsha = DictionaryManager().load(
+            dict_path,
+            expected_sha256=man.dict_sha256,
         )
-        actual_size = tmp_path.stat().st_size
-        if actual_size != man.orig_bytes:
-            raise IntegrityError(
-                f"Decompressed size mismatch: expected {man.orig_bytes} bytes, got {actual_size}."
-            )
-        actual_sha = sha256_file(tmp_path)
-        if actual_sha != man.sha256:
-            raise IntegrityError(
-                f"SHA-256 mismatch: expected {man.sha256}, got {actual_sha}."
-            )
-        return True
-    finally:
-        tmp_path.unlink(missing_ok=True)
+
+    selected_codec = get_codec(man.codec)
+    guard = DecompressionGuard(
+        input_bytes=artifact.stat().st_size,
+        max_output_bytes=max_output_bytes,
+        max_ratio=max_ratio,
+    )
+    sink = _HashingSink()
+    with artifact.open("rb") as fi:
+        selected_codec.decompress_stream(
+            fi,
+            sink,  # type: ignore[arg-type]
+            guard=guard,
+            chunk_size=DEFAULT_IO_CHUNK,
+            dict_data=dict_bytes,
+        )
+
+    if sink.bytes_written != man.orig_bytes:
+        raise IntegrityError(
+            f"Decompressed size mismatch: expected {man.orig_bytes} bytes, "
+            f"got {sink.bytes_written}."
+        )
+    actual_sha = sink.hexdigest()
+    if actual_sha != man.sha256:
+        raise IntegrityError(
+            f"SHA-256 mismatch: expected {man.sha256}, got {actual_sha}."
+        )
+    return True
 
 
 def archive_folder(

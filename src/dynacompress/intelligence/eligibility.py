@@ -61,6 +61,19 @@ class EligibilityResult:
         return asdict(self)
 
 
+def resolve_default_model_dir(model_dir: str | Path | None = None) -> Path:
+    """Resolve the Phase 21.4 model directory, falling back to repo root when CWD differs."""
+    default_rel = Path("models/phase21_4")
+    if model_dir is not None and Path(model_dir) != default_rel:
+        return Path(model_dir)
+    if default_rel.is_dir():
+        return default_rel
+    repo_candidate = Path(__file__).resolve().parents[3] / "models" / "phase21_4"
+    if repo_candidate.is_dir():
+        return repo_candidate
+    return default_rel
+
+
 def clear_model_cache() -> None:
     """Clear the thread-safe verified model cache (primarily for testing)."""
     with _CACHE_LOCK:
@@ -75,7 +88,7 @@ def load_verified_phase21_4_models(
     Raises FileNotFoundError or ValueError on missing/corrupted/incompatible artifacts.
     Never populates a partial cache entry.
     """
-    mdir = Path(model_dir)
+    mdir = resolve_default_model_dir(model_dir)
     cache_key = str(mdir.resolve())
 
     with _CACHE_LOCK:

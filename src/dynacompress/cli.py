@@ -400,7 +400,6 @@ def _resolve_ml_experimental(
 
     t_ml0 = time.perf_counter()
     p = Path(file_path)
-    model_dir = Path("models/phase21_4")
     codec_order = ("gzip", "bz2", "lzma", "zstd", "brotli")
     codec_to_id = {c: i for i, c in enumerate(codec_order)}
     objective = mode.upper() if mode.upper() in {"FAST", "BALANCED", "MAX"} else "BALANCED"
@@ -422,8 +421,13 @@ def _resolve_ml_experimental(
         "overhead_ms": 0.0,
     }
     try:
-        from .intelligence.eligibility import evaluate_ml_eligibility, validate_feature_row
+        from .intelligence.eligibility import (
+            evaluate_ml_eligibility,
+            resolve_default_model_dir,
+            validate_feature_row,
+        )
 
+        model_dir = resolve_default_model_dir()
         elig = evaluate_ml_eligibility(p, requested_strategy="ml-experimental", model_dir=model_dir)
         if not elig.eligible:
             diag["rejection_reason"] = elig.reason

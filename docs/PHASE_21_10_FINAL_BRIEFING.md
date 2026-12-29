@@ -1,9 +1,9 @@
 # DynaCompress — Phase 21.10 Final Briefing
 ## Selective ML Optimization Hardening & Production Integration
 
-**Date:** 2026-12-29  
-**Execution Mode:** Controlled Engineering, Integration, Testing & Validation  
-**Production Default:** `strategy.py` (unchanged; rule-based remains default)  
+**Date:** 2026-12-29
+**Execution Mode:** Controlled Engineering, Integration, Testing & Validation
+**Production Default:** `strategy.py` (unchanged; rule-based remains default)
 **ML Strategy:** Explicitly opt-in (`--strategy ml-experimental`), restricted to validated text domains `>= 10,240 bytes`
 
 ---

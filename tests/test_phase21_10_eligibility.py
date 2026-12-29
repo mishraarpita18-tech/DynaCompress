@@ -6,10 +6,13 @@ import json
 import math
 from pathlib import Path
 
+import pytest
+
 from dynacompress.cli import main
 from dynacompress.intelligence.eligibility import (
     ML_EXPECTED_FEATURE_COUNT,
     ML_MIN_FILE_SIZE_BYTES,
+    ML_SUPPORTED_EXTENSIONS,
     clear_model_cache,
     evaluate_ml_eligibility,
     load_verified_phase21_4_models,
@@ -53,7 +56,24 @@ def test_eligibility_size_boundaries(tmp_path: Path) -> None:
 
 
 def test_eligibility_extension_allowlist(tmp_path: Path) -> None:
-    for ext in (".py", ".js", ".html", ".css", ".json", ".csv", ".md", ".txt", ".xml", ".ndjson"):
+    expected_supported = (
+        ".py",
+        ".js",
+        ".html",
+        ".css",
+        ".json",
+        ".csv",
+        ".md",
+        ".txt",
+        ".xml",
+        ".yaml",
+        ".yml",
+        ".toml",
+        ".ndjson",
+        ".jsonl",
+    )
+    assert set(expected_supported) == ML_SUPPORTED_EXTENSIONS
+    for ext in expected_supported:
         f = tmp_path / f"ok{ext}"
         f.write_bytes(b"x" * ML_MIN_FILE_SIZE_BYTES)
         res = evaluate_ml_eligibility(f, requested_strategy="ml-experimental", check_models=False)
@@ -132,3 +152,27 @@ def test_cli_inspect_strategy_read_only(tmp_path: Path, capsys) -> None:
     assert out["used_fallback"] is True
     assert out["selected_strategy"] == "rule-based"
     assert f.read_bytes() == original
+
+
+def test_model_discovery_from_outside_repo_cwd(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, capsys
+) -> None:
+    clear_model_cache()
+    sample = tmp_path / "outside.py"
+    sample.write_bytes(b"def f():\n    return 42\n" * 600)
+
+    monkeypatch.chdir(tmp_path)
+    elig = evaluate_ml_eligibility(sample, requested_strategy="ml-experimental")
+    assert elig.eligible is True
+    assert elig.model_integrity_ok is True
+    assert elig.schema_ok is True
+
+    rc = main(
+        ["inspect-strategy", str(sample), "--strategy", "ml-experimental", "--mode", "balanced"]
+    )
+    assert rc == 0
+    out = json.loads(capsys.readouterr().out)
+    assert out["ml_eligible"] is True
+    assert out["model_integrity_ok"] is True
+    assert out["prediction_available"] is True
+    assert out["used_fallback"] is False

@@ -131,7 +131,7 @@ dfc compress README.md --strategy ml-experimental --mode balanced --ml-diagnosti
 - **Size threshold:** ML is only eligible for files `>= 10,240 bytes` (10 KiB). Smaller files fall back to `rule-based`.
 - **Text allowlist (14 extensions):** `.py`, `.js`, `.html`, `.css`, `.json`, `.csv`, `.md`, `.txt`, `.xml`, `.yaml`, `.yml`, `.toml`, `.ndjson`, `.jsonl`.
 - **Binary exclusion:** Binary formats (`.png`, `.jpg`, `.bmp`, `.tif`, `.parquet`, etc.) and unsupported extensions automatically fall back to `rule-based`.
-- **Model location:** Phase 21.4 models (`models/phase21_4/`) reside at the repository root and are verified by SHA-256 before loading. If `models/phase21_4/` is absent from the current working directory (or if `[ml]` dependencies are not installed), `dfc` safely falls back to `rule-based`.
+- **Model location:** Phase 21.4 models (`models/phase21_4/`) reside at the repository root and are verified by SHA-256 before loading (with automatic repository-root fallback when `dfc` is invoked from another working directory). If `models/phase21_4/` is unavailable (e.g., standalone wheel install without repo assets), `dfc` safely falls back to `rule-based`.
 - **Latency trade-off:** Warm ML feature extraction + 18-candidate prediction adds `~21 ms` per file, which reduces effective throughput on small-to-medium files compared to `rule-based`.
 
 ---
@@ -152,7 +152,7 @@ dfc compress README.md --strategy ml-experimental --mode balanced --ml-diagnosti
 ## Testing & Linting
 
 ```bash
-# Run the full test suite (70 tests)
+# Run the full test suite (74 tests)
 pytest -v
 
 # Run tests with coverage
@@ -175,7 +175,7 @@ DynaCompress/
 ├── models/                  # Trained Phase 21.4 GBDT models & SHA-256 evaluation metadata
 ├── src/dynacompress/        # Core compression engine, codecs, CLI, security, and intelligence
 │   └── intelligence/        # Feature extraction, eligibility gating, ML predictor, optimizer
-├── tests/                   # 70 automated unit, integration, and security tests
+├── tests/                   # 74 automated unit, integration, and security tests
 ├── pyproject.toml           # PEP 621 packaging, dependencies, pytest & ruff config
 └── README.md
 ```

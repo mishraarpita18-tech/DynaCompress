@@ -1,0 +1,878 @@
+{
+  "schema_version": "21.7",
+  "generated_utc": "2026-12-29T16:04:01.855602+00:00",
+  "random_seed": 42,
+  "total_acquired_ge_10kb": 85,
+  "rejected_duplicates": 1,
+  "failed_sources": [],
+  "repo_distribution": {
+    "apache_arrow_testing": 3,
+    "json_schema_test_suite": 25,
+    "mdn_data": 10,
+    "plotly_datasets": 30,
+    "seaborn_data": 17
+  },
+  "extension_distribution": {
+    ".csv": 48,
+    ".json": 35,
+    ".md": 2
+  },
+  "license_distribution": {
+    "Apache-2.0": 3,
+    "BSD-3-Clause": 17,
+    "CC0-1.0": 10,
+    "MIT": 55
+  },
+  "files": [
+    {
+      "repo_id": "seaborn_data",
+      "official_url": "https://github.com/mwaskom/seaborn-data",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_7\\seaborn_data\\files\\8338bf237a54_dowjones.csv",
+      "extension": ".csv",
+      "size_bytes": 11566,
+      "sha256": "8338bf237a54c2f3eb8f1f8f22e725fc2d718cc626528bbf0b36872075cc23a2",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "seaborn_data",
+      "official_url": "https://github.com/mwaskom/seaborn-data",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_7\\seaborn_data\\files\\dde0d140072e_planets.csv",
+      "extension": ".csv",
+      "size_bytes": 47217,
+      "sha256": "dde0d140072e8fa8813efc84e82bd8ec65ddcef6a710475032dc92889f1fde83",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "seaborn_data",
+      "official_url": "https://github.com/mwaskom/seaborn-data",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_7\\seaborn_data\\files\\e07636bd8af7_penguins.csv",
+      "extension": ".csv",
+      "size_bytes": 13478,
+      "sha256": "e07636bd8af74260099ea2f8678e2eabbf35def579940cc76f67061ee16c06c1",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "seaborn_data",
+      "official_url": "https://github.com/mwaskom/seaborn-data",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_7\\seaborn_data\\files\\a6d10044887e_planets.csv",
+      "extension": ".csv",
+      "size_bytes": 36263,
+      "sha256": "a6d10044887e17396974525a366f5fa2e4b34df70f491e64eb9943de0e3d3825",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "seaborn_data",
+      "official_url": "https://github.com/mwaskom/seaborn-data",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_7\\seaborn_data\\files\\08d6d71784db_taxis.csv",
+      "extension": ".csv",
+      "size_bytes": 869349,
+      "sha256": "08d6d71784dbaa2651fee37fc03389754194c05d72d2d19cbc2c799dea6ac09d",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "seaborn_data",
+      "official_url": "https://github.com/mwaskom/seaborn-data",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_7\\seaborn_data\\files\\a6ea8fad5919_seaice.csv",
+      "extension": ".csv",
+      "size_bytes": 231046,
+      "sha256": "a6ea8fad59199919f3ab3ece99b46dc7484e58824f30af2924316205b411e509",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "seaborn_data",
+      "official_url": "https://github.com/mwaskom/seaborn-data",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_7\\seaborn_data\\files\\04e495fcfcf0_titanic.csv",
+      "extension": ".csv",
+      "size_bytes": 57726,
+      "sha256": "04e495fcfcf0d1159f4c0a1727bfd3a06370632ae7def0a9407eefdd9ea387eb",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "seaborn_data",
+      "official_url": "https://github.com/mwaskom/seaborn-data",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_7\\seaborn_data\\files\\487aa5d6a546_mpg.csv",
+      "extension": ".csv",
+      "size_bytes": 17727,
+      "sha256": "487aa5d6a546b71a819aca1429baa17fa718f99b61604f077276b6d3e8452ee1",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "seaborn_data",
+      "official_url": "https://github.com/mwaskom/seaborn-data",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_7\\seaborn_data\\files\\87bf524f8535_healthexp.csv",
+      "extension": ".csv",
+      "size_bytes": 35139,
+      "sha256": "87bf524f8535a9bd4ae541cb16a37b15d220db4541fa1054c30834d98c37dd96",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "seaborn_data",
+      "official_url": "https://github.com/mwaskom/seaborn-data",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_7\\seaborn_data\\files\\dd8ed5e18358_dots.csv",
+      "extension": ".csv",
+      "size_bytes": 25742,
+      "sha256": "dd8ed5e18358ec23250ecc877c98d0212c0419d0152e1bf5387b20341059842b",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "seaborn_data",
+      "official_url": "https://github.com/mwaskom/seaborn-data",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_7\\seaborn_data\\files\\8b1bc9643298_dowjones.csv",
+      "extension": ".csv",
+      "size_bytes": 11349,
+      "sha256": "8b1bc96432981689eb6d00de1909fb1f61aa82064418a39104ec186dfd22c539",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "seaborn_data",
+      "official_url": "https://github.com/mwaskom/seaborn-data",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_7\\seaborn_data\\files\\c0e6b037a130_taxis.csv",
+      "extension": ".csv",
+      "size_bytes": 687937,
+      "sha256": "c0e6b037a130e6939b44bd47d8e713091f51e85ae065523a5298eb3a1adb4632",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "seaborn_data",
+      "official_url": "https://github.com/mwaskom/seaborn-data",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_7\\seaborn_data\\files\\81787d320d7f_titanic.csv",
+      "extension": ".csv",
+      "size_bytes": 57018,
+      "sha256": "81787d320d7f7b03df935e91de8bd19e11d45c5bbcab86ef4d4a76dc91b7d4f2",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "seaborn_data",
+      "official_url": "https://github.com/mwaskom/seaborn-data",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_7\\seaborn_data\\files\\c14b8b855ea7_mpg.csv",
+      "extension": ".csv",
+      "size_bytes": 21222,
+      "sha256": "c14b8b855ea7ee86cb9736bf8caaf281c4685ca08826f3eb2acaccaaf40f0d5a",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "seaborn_data",
+      "official_url": "https://github.com/mwaskom/seaborn-data",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_7\\seaborn_data\\files\\a2df22b9868f_seaice.csv",
+      "extension": ".csv",
+      "size_bytes": 97883,
+      "sha256": "a2df22b9868f428629b56961846306e04795369bc9cbe644aff64107975a8870",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "seaborn_data",
+      "official_url": "https://github.com/mwaskom/seaborn-data",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_7\\seaborn_data\\files\\538dd9952e03_brain_networks.csv",
+      "extension": ".csv",
+      "size_bytes": 1075911,
+      "sha256": "538dd9952e03837a78242494cee2583c3eaf3fe5978a60ebad05235bc60a0c82",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "seaborn_data",
+      "official_url": "https://github.com/mwaskom/seaborn-data",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_7\\seaborn_data\\files\\8a0bfdce94da_fmri.csv",
+      "extension": ".csv",
+      "size_bytes": 38329,
+      "sha256": "8a0bfdce94daa31c95ae9f49ca6a2a3ac39e2fe85719c892cb0b06bca94ffe3e",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "plotly_datasets",
+      "official_url": "https://github.com/plotly/datasets",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\plotly_datasets\\files\\fe8389588fef_data.csv",
+      "extension": ".csv",
+      "size_bytes": 113893,
+      "sha256": "fe8389588fefd77780e972d0bf03ba0905b4c11cdd6b397b27adf137c360f53c",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "plotly_datasets",
+      "official_url": "https://github.com/plotly/datasets",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\plotly_datasets\\files\\008b0420aca9_data.csv",
+      "extension": ".csv",
+      "size_bytes": 108960,
+      "sha256": "008b0420aca9cf20e5cc0dc6cd06221a6d7bb5e239d3f09ead0c3279fdf8e7b0",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "plotly_datasets",
+      "official_url": "https://github.com/plotly/datasets",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\plotly_datasets\\files\\a83b3d83a2da_data.csv",
+      "extension": ".csv",
+      "size_bytes": 115469,
+      "sha256": "a83b3d83a2da5782834db63b68299b404856cf2b038062a8fd8b06aece9604c8",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "plotly_datasets",
+      "official_url": "https://github.com/plotly/datasets",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\plotly_datasets\\files\\9c8cb4ec1506_data.csv",
+      "extension": ".csv",
+      "size_bytes": 114019,
+      "sha256": "9c8cb4ec150669aefe44b91fed1af450d093119ce014a5549299327d656ef5a0",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "plotly_datasets",
+      "official_url": "https://github.com/plotly/datasets",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\plotly_datasets\\files\\1c9d2c695f81_data.csv",
+      "extension": ".csv",
+      "size_bytes": 109039,
+      "sha256": "1c9d2c695f81b8b151273b8b6333c15a35f7d4caa6d3941ef5085c2a7d4a5c41",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "plotly_datasets",
+      "official_url": "https://github.com/plotly/datasets",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\plotly_datasets\\files\\b87be0085c27_data.csv",
+      "extension": ".csv",
+      "size_bytes": 113844,
+      "sha256": "b87be0085c27d85c817477d91b9789c281498b630422cb65cda340f3f0338b84",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "plotly_datasets",
+      "official_url": "https://github.com/plotly/datasets",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\plotly_datasets\\files\\ddbdbbcc861a_data.csv",
+      "extension": ".csv",
+      "size_bytes": 109102,
+      "sha256": "ddbdbbcc861a6a0e45a01c2a663f192f9acda465dc52edcec1330bce136dcd59",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "plotly_datasets",
+      "official_url": "https://github.com/plotly/datasets",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\plotly_datasets\\files\\96c1ece04c36_data.csv",
+      "extension": ".csv",
+      "size_bytes": 122338,
+      "sha256": "96c1ece04c36cc93ec9c7fbb4b292a5349508875a230bf88e88f4c54773ca888",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "plotly_datasets",
+      "official_url": "https://github.com/plotly/datasets",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\plotly_datasets\\files\\743997ed9af9_data.csv",
+      "extension": ".csv",
+      "size_bytes": 116092,
+      "sha256": "743997ed9af981a0fa7eeef69e9583afe733b739ce50787edc38ed93e0bbc7a4",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "plotly_datasets",
+      "official_url": "https://github.com/plotly/datasets",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\plotly_datasets\\files\\8e5352c72ed7_data.csv",
+      "extension": ".csv",
+      "size_bytes": 113927,
+      "sha256": "8e5352c72ed7a5a63e02669f8b3c9daf6701fdd741ed7647a34349b3b22249a0",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "plotly_datasets",
+      "official_url": "https://github.com/plotly/datasets",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\plotly_datasets\\files\\3553b17c794f_data.csv",
+      "extension": ".csv",
+      "size_bytes": 114512,
+      "sha256": "3553b17c794fd5c19946c62819fe7f5ea3773dcb1d5b79f870f963fdbfe95e6c",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "plotly_datasets",
+      "official_url": "https://github.com/plotly/datasets",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\plotly_datasets\\files\\2b14f4dd970e_data.csv",
+      "extension": ".csv",
+      "size_bytes": 113915,
+      "sha256": "2b14f4dd970ee1ae2e8ffda329fc1a80e304f45becf704d5056612acb2a3fb96",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "plotly_datasets",
+      "official_url": "https://github.com/plotly/datasets",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\plotly_datasets\\files\\73d4617cd429_data.csv",
+      "extension": ".csv",
+      "size_bytes": 120680,
+      "sha256": "73d4617cd4298eabce8b150b177d67b4d803a2f449cbaa533aab6d8015b47432",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "plotly_datasets",
+      "official_url": "https://github.com/plotly/datasets",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\plotly_datasets\\files\\d7fd3bdaf37e_data.csv",
+      "extension": ".csv",
+      "size_bytes": 115573,
+      "sha256": "d7fd3bdaf37e2032a60b0771c187ea1c488ae9fb982bb9807c3b0770796ce1d3",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "plotly_datasets",
+      "official_url": "https://github.com/plotly/datasets",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\plotly_datasets\\files\\cf3f413f9125_data.csv",
+      "extension": ".csv",
+      "size_bytes": 115807,
+      "sha256": "cf3f413f91256c26ba0f52cd094b7787dc3dcf6c32e6da0149d8034c517bec00",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "plotly_datasets",
+      "official_url": "https://github.com/plotly/datasets",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\plotly_datasets\\files\\6179b204f5c6_data.csv",
+      "extension": ".csv",
+      "size_bytes": 121971,
+      "sha256": "6179b204f5c67daf9bc4e7f6316ee1ecd91e76d74a370b93aa4accf39ea9c985",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "plotly_datasets",
+      "official_url": "https://github.com/plotly/datasets",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\plotly_datasets\\files\\ebbc850e6433_data.csv",
+      "extension": ".csv",
+      "size_bytes": 114266,
+      "sha256": "ebbc850e64336c1f5b9439b78f4ec2cd1c149539161143a95e52c543201272fe",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "plotly_datasets",
+      "official_url": "https://github.com/plotly/datasets",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\plotly_datasets\\files\\920be98f58e7_custom_heatmap_colorscale.json",
+      "extension": ".json",
+      "size_bytes": 10076,
+      "sha256": "920be98f58e754aa0b62d9086690ec210693e15fb4e4bfcb994438897e3eb73c",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "plotly_datasets",
+      "official_url": "https://github.com/plotly/datasets",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\plotly_datasets\\files\\2a5a86a276bc_data.csv",
+      "extension": ".csv",
+      "size_bytes": 109110,
+      "sha256": "2a5a86a276bcc4356feedc95f0f3edb8fba664e76c0ad27a037546e7f68addfe",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "plotly_datasets",
+      "official_url": "https://github.com/plotly/datasets",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\plotly_datasets\\files\\6e33818daa2b_volcano_db.csv",
+      "extension": ".csv",
+      "size_bytes": 136976,
+      "sha256": "6e33818daa2b0b4cec7ec96fa36e657e4f3ba137f52d4087a224f4cd9e0e8d9f",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "plotly_datasets",
+      "official_url": "https://github.com/plotly/datasets",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\plotly_datasets\\files\\61f5f6e78934_data.csv",
+      "extension": ".csv",
+      "size_bytes": 113980,
+      "sha256": "61f5f6e789340a268a4951af0bac6c89a1b491b2106a54e183987ed07248147b",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "plotly_datasets",
+      "official_url": "https://github.com/plotly/datasets",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\plotly_datasets\\files\\9da1a7815297_df_AR_lat_lon.csv",
+      "extension": ".csv",
+      "size_bytes": 369314,
+      "sha256": "9da1a7815297f4dca31412ad488517b9178924377dd63b301fc6c9ed75fb3d1a",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "plotly_datasets",
+      "official_url": "https://github.com/plotly/datasets",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\plotly_datasets\\files\\20eb668da674_manhattan_data.csv",
+      "extension": ".csv",
+      "size_bytes": 939280,
+      "sha256": "20eb668da67431679afc1f9816a051f037c209b99027bcbb6c33019f006c6547",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "plotly_datasets",
+      "official_url": "https://github.com/plotly/datasets",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\plotly_datasets\\files\\f0cd50ed806d_data.csv",
+      "extension": ".csv",
+      "size_bytes": 115286,
+      "sha256": "f0cd50ed806da008bfe741902a5bf24f3c1c64e5a6349cd7a625c7b6827a43c1",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "plotly_datasets",
+      "official_url": "https://github.com/plotly/datasets",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\plotly_datasets\\files\\27ba1a64b6ac_data.csv",
+      "extension": ".csv",
+      "size_bytes": 115003,
+      "sha256": "27ba1a64b6ac53f7097f379243e3e4589139966d70e48cc7571045a786d44331",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "plotly_datasets",
+      "official_url": "https://github.com/plotly/datasets",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\plotly_datasets\\files\\eb46246dbb99_data.csv",
+      "extension": ".csv",
+      "size_bytes": 113946,
+      "sha256": "eb46246dbb99f8a84572bd55368b7a0911c7241195342e1102c84e7ad75f1794",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "plotly_datasets",
+      "official_url": "https://github.com/plotly/datasets",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\plotly_datasets\\files\\0592f68091c4_data.csv",
+      "extension": ".csv",
+      "size_bytes": 125760,
+      "sha256": "0592f68091c4aa7a4006d1f014a0b558e1213df88496af0785280daee0701612",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "plotly_datasets",
+      "official_url": "https://github.com/plotly/datasets",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\plotly_datasets\\files\\b720fbe08821_data.csv",
+      "extension": ".csv",
+      "size_bytes": 128082,
+      "sha256": "b720fbe08821a21c3e5dc810c3044bba0064c50125939dd3b91b40f6b72a8bc6",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "plotly_datasets",
+      "official_url": "https://github.com/plotly/datasets",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\plotly_datasets\\files\\a27b6aaf69b1_data.csv",
+      "extension": ".csv",
+      "size_bytes": 108994,
+      "sha256": "a27b6aaf69b160098e15f72a8e84e053569e2afe5cb8117d85bb7b4b1d537144",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "plotly_datasets",
+      "official_url": "https://github.com/plotly/datasets",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\plotly_datasets\\files\\cf2b83643c79_eu-indicators.csv",
+      "extension": ".csv",
+      "size_bytes": 1690177,
+      "sha256": "cf2b83643c790510388ed9cf8cd42831251f366f39820a5f35eb5277376336bf",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "apache_arrow_testing",
+      "official_url": "https://github.com/apache/arrow-testing",
+      "license": "Apache-2.0",
+      "path": "datasets\\raw\\phase21_7\\apache_arrow_testing\\files\\7c11dc51ba12_aggregate_test_100.csv",
+      "extension": ".csv",
+      "size_bytes": 14673,
+      "sha256": "7c11dc51ba127c6b2b368dcb2fe22aceefb9e412ce8735c39586d969de4a3c38",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "apache_arrow_testing",
+      "official_url": "https://github.com/apache/arrow-testing",
+      "license": "Apache-2.0",
+      "path": "datasets\\raw\\phase21_7\\apache_arrow_testing\\files\\e39c425e9339_blogs.json",
+      "extension": ".json",
+      "size_bytes": 25567,
+      "sha256": "e39c425e93396b42e66b397094332ffb2966dcb33235fc238c3f551f8b3a4278",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "apache_arrow_testing",
+      "official_url": "https://github.com/apache/arrow-testing",
+      "license": "Apache-2.0",
+      "path": "datasets\\raw\\phase21_7\\apache_arrow_testing\\files\\bc048aa78372_aggregate_test_100_with_dates.csv",
+      "extension": ".csv",
+      "size_bytes": 18283,
+      "sha256": "bc048aa7837214db7b05adca3bcb0c90887e8fe46417b070994d29074fb8e773",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "json_schema_test_suite",
+      "official_url": "https://github.com/json-schema-org/JSON-Schema-Test-Suite",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\json_schema_test_suite\\files\\75ff1e1a78b3_format-ipv6.json",
+      "extension": ".json",
+      "size_bytes": 10763,
+      "sha256": "75ff1e1a78b3e5e21e35b6db58c2cb2545e1079015204e27ac83cab08159039a",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "json_schema_test_suite",
+      "official_url": "https://github.com/json-schema-org/JSON-Schema-Test-Suite",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\json_schema_test_suite\\files\\79feb31a8fec_id.json",
+      "extension": ".json",
+      "size_bytes": 33245,
+      "sha256": "79feb31a8fec3a5062b4f4a0116e4a619ec15836fa6d13c33a1e9e760b037e89",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "json_schema_test_suite",
+      "official_url": "https://github.com/json-schema-org/JSON-Schema-Test-Suite",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\json_schema_test_suite\\files\\7a3958a52838_format-idn-hostname.json",
+      "extension": ".json",
+      "size_bytes": 31107,
+      "sha256": "7a3958a528380d13c2d8d6fb64db25814d677ee8482ac5e6bcab403b4a0fe504",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "json_schema_test_suite",
+      "official_url": "https://github.com/json-schema-org/JSON-Schema-Test-Suite",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\json_schema_test_suite\\files\\91c580eedd88_format-date.json",
+      "extension": ".json",
+      "size_bytes": 17990,
+      "sha256": "91c580eedd88a2391e8c364e337011267cf0492231a8d0d70d60b45b1f1b861e",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "json_schema_test_suite",
+      "official_url": "https://github.com/json-schema-org/JSON-Schema-Test-Suite",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\json_schema_test_suite\\files\\884802fae94b_format-time.json",
+      "extension": ".json",
+      "size_bytes": 15461,
+      "sha256": "884802fae94bb2889fae0ddb7754b5313cb497840ab27fe4c17b6db568fd8a16",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "json_schema_test_suite",
+      "official_url": "https://github.com/json-schema-org/JSON-Schema-Test-Suite",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\json_schema_test_suite\\files\\5f4dd923ef9e_ref-legacy.json",
+      "extension": ".json",
+      "size_bytes": 13017,
+      "sha256": "5f4dd923ef9e4271a395f3dc490fd4713003b0d810453ce2b1369377ac35b66e",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "json_schema_test_suite",
+      "official_url": "https://github.com/json-schema-org/JSON-Schema-Test-Suite",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\json_schema_test_suite\\files\\1adb38b16cc2_bignum.json",
+      "extension": ".json",
+      "size_bytes": 11587,
+      "sha256": "1adb38b16cc2d826c1949aa9bd747b7fa59bcfa793578a8104f217830fc1b826",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "json_schema_test_suite",
+      "official_url": "https://github.com/json-schema-org/JSON-Schema-Test-Suite",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\json_schema_test_suite\\files\\bdaba8024ec1_dependentSchemas.json",
+      "extension": ".json",
+      "size_bytes": 12482,
+      "sha256": "bdaba8024ec14f532e4999a6f8e40f3d93d32294e59d9a11cff3f6487baaaf3b",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "json_schema_test_suite",
+      "official_url": "https://github.com/json-schema-org/JSON-Schema-Test-Suite",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\json_schema_test_suite\\files\\fd55793112b1_unevaluated.json",
+      "extension": ".json",
+      "size_bytes": 16179,
+      "sha256": "fd55793112b1b04a8678963a618a4b26c045a5a8382e6a34aa3fd0e9ec73b996",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "json_schema_test_suite",
+      "official_url": "https://github.com/json-schema-org/JSON-Schema-Test-Suite",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\json_schema_test_suite\\files\\8e3c9cd8061a_ecmascript-regex.json",
+      "extension": ".json",
+      "size_bytes": 22425,
+      "sha256": "8e3c9cd8061a19dddc21d372ec6498eafd66a05e9d0908086a38d4d37e7bec19",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "json_schema_test_suite",
+      "official_url": "https://github.com/json-schema-org/JSON-Schema-Test-Suite",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\json_schema_test_suite\\files\\e5975ff0b772_format-duration.json",
+      "extension": ".json",
+      "size_bytes": 10564,
+      "sha256": "e5975ff0b772da3a154c06a11af692ca942695b919b7bb34fb36df5356838514",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "json_schema_test_suite",
+      "official_url": "https://github.com/json-schema-org/JSON-Schema-Test-Suite",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\json_schema_test_suite\\files\\35423ffb986f_uniqueItems.json",
+      "extension": ".json",
+      "size_bytes": 24869,
+      "sha256": "35423ffb986f2f8e1f0a352dc3462a9938968e4373c8b21e75eca5a01844bcb5",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "json_schema_test_suite",
+      "official_url": "https://github.com/json-schema-org/JSON-Schema-Test-Suite",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\json_schema_test_suite\\files\\4ebc23624b92_format-hostname.json",
+      "extension": ".json",
+      "size_bytes": 20055,
+      "sha256": "4ebc23624b92cf902ae1daf4eabbbc40173f492be1baaa2b3d44daebb545ae4e",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "json_schema_test_suite",
+      "official_url": "https://github.com/json-schema-org/JSON-Schema-Test-Suite",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\json_schema_test_suite\\files\\b3616d4849eb_type.json",
+      "extension": ".json",
+      "size_bytes": 20444,
+      "sha256": "b3616d4849ebe74350d92f63c6cd64aae2cc9c34d17155c9504c05e226bab326",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "json_schema_test_suite",
+      "official_url": "https://github.com/json-schema-org/JSON-Schema-Test-Suite",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\json_schema_test_suite\\files\\a99788865897_vocabulary.json",
+      "extension": ".json",
+      "size_bytes": 11630,
+      "sha256": "a997888658972aefab4e0a99eb988d6a8e7d02e4806006b39acbf2efe943426d",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "json_schema_test_suite",
+      "official_url": "https://github.com/json-schema-org/JSON-Schema-Test-Suite",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\json_schema_test_suite\\files\\65eb3f2e24e1_format-email.json",
+      "extension": ".json",
+      "size_bytes": 15895,
+      "sha256": "65eb3f2e24e180e42f994f7b3150029e8d5770ca75eebf9ff00a324aa410e6c6",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "json_schema_test_suite",
+      "official_url": "https://github.com/json-schema-org/JSON-Schema-Test-Suite",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\json_schema_test_suite\\files\\dd5749fbec38_id-legacy.json",
+      "extension": ".json",
+      "size_bytes": 58027,
+      "sha256": "dd5749fbec38901c50aad190f2e1405c38d355fd95d0fe6946aa6732490b93e7",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "json_schema_test_suite",
+      "official_url": "https://github.com/json-schema-org/JSON-Schema-Test-Suite",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\json_schema_test_suite\\files\\c1a810f014fe_items.json",
+      "extension": ".json",
+      "size_bytes": 27911,
+      "sha256": "c1a810f014fe0588ad66fb5787bc99f18d004b7d53f928030bf5f5ee10603308",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "json_schema_test_suite",
+      "official_url": "https://github.com/json-schema-org/JSON-Schema-Test-Suite",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\json_schema_test_suite\\files\\6c644b466b0d_const.json",
+      "extension": ".json",
+      "size_bytes": 13603,
+      "sha256": "6c644b466b0d72cfb4f92a07759dd70090bda49eb3770cba24d55f5d35ca8d20",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "json_schema_test_suite",
+      "official_url": "https://github.com/json-schema-org/JSON-Schema-Test-Suite",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\json_schema_test_suite\\files\\4f327c9f6712_unevaluatedProperties.json",
+      "extension": ".json",
+      "size_bytes": 57177,
+      "sha256": "4f327c9f671266d2a3c23e57fb7b1810285ed9d16750287c7c1dd120f17b5eb2",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "json_schema_test_suite",
+      "official_url": "https://github.com/json-schema-org/JSON-Schema-Test-Suite",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\json_schema_test_suite\\files\\9e025e92ffc3_multipleOf.json",
+      "extension": ".json",
+      "size_bytes": 10203,
+      "sha256": "9e025e92ffc38be62891186e68f1e2f0889bea0e4ae3658089b529be8139fb47",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "json_schema_test_suite",
+      "official_url": "https://github.com/json-schema-org/JSON-Schema-Test-Suite",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\json_schema_test_suite\\files\\ec340f246c54_format-uri-template.json",
+      "extension": ".json",
+      "size_bytes": 12140,
+      "sha256": "ec340f246c54857d37f78bb0ce12738b09f56c181298a5f697236ddfb988e8a3",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "json_schema_test_suite",
+      "official_url": "https://github.com/json-schema-org/JSON-Schema-Test-Suite",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\json_schema_test_suite\\files\\07b3e6741a72_format-uri.json",
+      "extension": ".json",
+      "size_bytes": 11855,
+      "sha256": "07b3e6741a724d174700c65d57a600dae490d85da6fd5792175b1fa0634f6ded",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "json_schema_test_suite",
+      "official_url": "https://github.com/json-schema-org/JSON-Schema-Test-Suite",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\json_schema_test_suite\\files\\0af9c09e40a8_unevaluatedItems.json",
+      "extension": ".json",
+      "size_bytes": 47804,
+      "sha256": "0af9c09e40a86d6a8bf9ff81fee0d1ed88d9910a1e1245ec06738bb95432aae9",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "json_schema_test_suite",
+      "official_url": "https://github.com/json-schema-org/JSON-Schema-Test-Suite",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_7\\json_schema_test_suite\\files\\f63e9ec1f55d_dependentRequired.json",
+      "extension": ".json",
+      "size_bytes": 17184,
+      "sha256": "f63e9ec1f55d75c6f18c1edc79205f32d8bd1d88de412f086bfde21579cc6e7e",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "mdn_data",
+      "official_url": "https://github.com/mdn/data",
+      "license": "CC0-1.0",
+      "path": "datasets\\raw\\phase21_7\\mdn_data\\files\\62c6d148285c_properties.schema.json",
+      "extension": ".json",
+      "size_bytes": 16079,
+      "sha256": "62c6d148285c4406e6a05bc99afa8960455bebd95a56f8b820d55e63d7a40b92",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "mdn_data",
+      "official_url": "https://github.com/mdn/data",
+      "license": "CC0-1.0",
+      "path": "datasets\\raw\\phase21_7\\mdn_data\\files\\dbe15f200e75_selectors.json",
+      "extension": ".json",
+      "size_bytes": 30058,
+      "sha256": "dbe15f200e755369dfb10d6ca3a18a470f880e5cb37c553de3d7b051c29e84aa",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "mdn_data",
+      "official_url": "https://github.com/mdn/data",
+      "license": "CC0-1.0",
+      "path": "datasets\\raw\\phase21_7\\mdn_data\\files\\cab34f9f0bd9_at-rules.json",
+      "extension": ".json",
+      "size_bytes": 20505,
+      "sha256": "cab34f9f0bd9c2acf0451f242242f80b92b920c502fdc3191fef1844994fde30",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "mdn_data",
+      "official_url": "https://github.com/mdn/data",
+      "license": "CC0-1.0",
+      "path": "datasets\\raw\\phase21_7\\mdn_data\\files\\bc74e73303f1_css.json",
+      "extension": ".json",
+      "size_bytes": 176867,
+      "sha256": "bc74e73303f1ac4c523cc0d470800c78ec4152ead6cb6da85bb843d57f24a95a",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "mdn_data",
+      "official_url": "https://github.com/mdn/data",
+      "license": "CC0-1.0",
+      "path": "datasets\\raw\\phase21_7\\mdn_data\\files\\8fac43e7df02_inheritance.json",
+      "extension": ".json",
+      "size_bytes": 53040,
+      "sha256": "8fac43e7df024005bc38d32b39fc376cb46e45e003e3963db79ca693a5bcf264",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "mdn_data",
+      "official_url": "https://github.com/mdn/data",
+      "license": "CC0-1.0",
+      "path": "datasets\\raw\\phase21_7\\mdn_data\\files\\7056a5f26393_updating_css_json.md",
+      "extension": ".md",
+      "size_bytes": 12502,
+      "sha256": "7056a5f263930108604d6d889067589fea4178dae63f3c5cc4ea8ff507c16cd6",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "mdn_data",
+      "official_url": "https://github.com/mdn/data",
+      "license": "CC0-1.0",
+      "path": "datasets\\raw\\phase21_7\\mdn_data\\files\\bb2c00b48d90_syntaxes.json",
+      "extension": ".json",
+      "size_bytes": 40339,
+      "sha256": "bb2c00b48d906bb7a84197fe9de1cab0be847b75c25599c9035fe7e3d5587d94",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "mdn_data",
+      "official_url": "https://github.com/mdn/data",
+      "license": "CC0-1.0",
+      "path": "datasets\\raw\\phase21_7\\mdn_data\\files\\732fb3e6a83f_properties.json",
+      "extension": ".json",
+      "size_bytes": 365052,
+      "sha256": "732fb3e6a83fa349c1a251aa8f9f6aa0b0b3e3ec1f117a128e9997ab36cd94e9",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "mdn_data",
+      "official_url": "https://github.com/mdn/data",
+      "license": "CC0-1.0",
+      "path": "datasets\\raw\\phase21_7\\mdn_data\\files\\a1ffe9745703_CHANGELOG.md",
+      "extension": ".md",
+      "size_bytes": 68131,
+      "sha256": "a1ffe9745703d43f93efb46c74b5467016ecf79205b6c951357dc988fd69eb08",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    },
+    {
+      "repo_id": "mdn_data",
+      "official_url": "https://github.com/mdn/data",
+      "license": "CC0-1.0",
+      "path": "datasets\\raw\\phase21_7\\mdn_data\\files\\c0725e7511e2_functions.json",
+      "extension": ".json",
+      "size_bytes": 28249,
+      "sha256": "c0725e7511e297316e40a987bc0daa00dc610b622eedfdcf4923ece2238f1b6c",
+      "acquired_utc": "2026-12-29T16:04:01.855602+00:00"
+    }
+  ]
+}

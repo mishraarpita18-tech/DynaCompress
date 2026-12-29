@@ -1,0 +1,70 @@
+{
+  "test_files_ge_10kb": 12,
+  "cold_load_ms": 2834.09,
+  "mean_warm_overhead_ms": 21.04,
+  "strategies": {
+    "rule_fast": {
+      "mean_ratio": 0.2762,
+      "mean_comp_mbps": 6.23,
+      "mean_decomp_mbps": 3.03,
+      "mean_peak_mem_mb": 1.4,
+      "fallbacks": 0,
+      "codecs": {
+        "zstd": 12
+      }
+    },
+    "ml_fast": {
+      "mean_ratio": 0.2888,
+      "mean_comp_mbps": 8.33,
+      "mean_decomp_mbps": 3.0,
+      "mean_peak_mem_mb": 2.09,
+      "fallbacks": 0,
+      "codecs": {
+        "gzip": 8,
+        "zstd": 4
+      }
+    },
+    "rule_balanced": {
+      "mean_ratio": 0.2593,
+      "mean_comp_mbps": 4.87,
+      "mean_decomp_mbps": 3.05,
+      "mean_peak_mem_mb": 1.4,
+      "fallbacks": 0,
+      "codecs": {
+        "zstd": 12
+      }
+    },
+    "ml_balanced": {
+      "mean_ratio": 0.2539,
+      "mean_comp_mbps": 5.83,
+      "mean_decomp_mbps": 3.12,
+      "mean_peak_mem_mb": 1.76,
+      "fallbacks": 0,
+      "codecs": {
+        "brotli": 7,
+        "gzip": 5
+      }
+    },
+    "rule_max": {
+      "mean_ratio": 0.2426,
+      "mean_comp_mbps": 1.95,
+      "mean_decomp_mbps": 2.67,
+      "mean_peak_mem_mb": 1.29,
+      "fallbacks": 0,
+      "codecs": {
+        "brotli": 12
+      }
+    },
+    "ml_max": {
+      "mean_ratio": 0.2453,
+      "mean_comp_mbps": 4.56,
+      "mean_decomp_mbps": 3.1,
+      "mean_peak_mem_mb": 1.38,
+      "fallbacks": 0,
+      "codecs": {
+        "brotli": 11,
+        "gzip": 1
+      }
+    }
+  }
+}

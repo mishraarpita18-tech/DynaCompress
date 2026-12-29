@@ -1,0 +1,856 @@
+{
+  "schema_version": "1.0",
+  "generated_utc": "2026-12-29T13:35:11.426517+00:00",
+  "total_occurrences": 77,
+  "unique_canonical_files": 76,
+  "duplicate_occurrences": 1,
+  "canonical_files": [
+    {
+      "canonical_sha256": "0319ce7fe1f51b14eace3de879fe7da15418d1525d3176c2b26c5985943a3cad",
+      "canonical_dataset_id": "snappy_testdata",
+      "canonical_file_name": "urls.10K",
+      "canonical_file_path": "datasets\\raw\\snappy_testdata\\files\\urls.10K",
+      "file_size": 702087,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "snappy_testdata"
+      ]
+    },
+    {
+      "canonical_sha256": "0e82e54e695c1938e4193448022543845b33020c8be6bf3bf3ead2224903e08c",
+      "canonical_dataset_id": "silesia",
+      "canonical_file_name": "xml",
+      "canonical_file_path": "datasets\\raw\\silesia\\unpacked\\xml",
+      "file_size": 5345280,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "silesia"
+      ]
+    },
+    {
+      "canonical_sha256": "0eac0114a3dfe6e2ee1f345a0f79d653cb26c3bc9f0ed79238af4933422b7578",
+      "canonical_dataset_id": "silesia",
+      "canonical_file_name": "reymont",
+      "canonical_file_path": "datasets\\raw\\silesia\\unpacked\\reymont",
+      "file_size": 6627202,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "silesia"
+      ]
+    },
+    {
+      "canonical_sha256": "0ec3a75089bb52342813496b17e51377bc9eba3cb519a444d67025354841d650",
+      "canonical_dataset_id": "calgary",
+      "canonical_file_name": "pic",
+      "canonical_file_path": "datasets\\raw\\calgary\\files\\pic",
+      "file_size": 513216,
+      "occurrence_count": 2,
+      "datasets_seen": [
+        "calgary",
+        "canterbury"
+      ]
+    },
+    {
+      "canonical_sha256": "0f1a13936e358191533aca4a32ff42906d1b7f641f3afb0a90458b2410419fcf",
+      "canonical_dataset_id": "calgary",
+      "canonical_file_name": "bib",
+      "canonical_file_path": "datasets\\raw\\calgary\\files\\bib",
+      "file_size": 111261,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "calgary"
+      ]
+    },
+    {
+      "canonical_sha256": "11585d96a1b06637dff4f0bbe0e986cd258401ae701505265c9ce6bc7a7eefab",
+      "canonical_dataset_id": "dynacompress_repo",
+      "canonical_file_name": "detector.py",
+      "canonical_file_path": "datasets\\raw\\dynacompress_repo\\files\\detector.py",
+      "file_size": 5911,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "dynacompress_repo"
+      ]
+    },
+    {
+      "canonical_sha256": "117a00c6af3e1c57f20013a8f1b468158f70634f685a348bedb7e4069cdd576a",
+      "canonical_dataset_id": "calgary",
+      "canonical_file_name": "trans",
+      "canonical_file_path": "datasets\\raw\\calgary\\files\\trans",
+      "file_size": 93695,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "calgary"
+      ]
+    },
+    {
+      "canonical_sha256": "151377a9d6aa9b7e872000269707a15e2b038c826340628e6f4d8b4db9ec3c19",
+      "canonical_dataset_id": "calgary",
+      "canonical_file_name": "progc",
+      "canonical_file_path": "datasets\\raw\\calgary\\files\\progc",
+      "file_size": 39611,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "calgary"
+      ]
+    },
+    {
+      "canonical_sha256": "1afa755e8bb06a862eb06f5db7ee606dce8e7accc05dcccbec8b0b7f96e0b38c",
+      "canonical_dataset_id": "dynacompress_repo",
+      "canonical_file_name": "intelligence____init__.py",
+      "canonical_file_path": "datasets\\raw\\dynacompress_repo\\files\\intelligence____init__.py",
+      "file_size": 1989,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "dynacompress_repo"
+      ]
+    },
+    {
+      "canonical_sha256": "1b0805dfc0ae706b35aac2bb4e15f02485efd24dda5dbd29de7b2f84d1a88c15",
+      "canonical_dataset_id": "canterbury",
+      "canonical_file_name": "grammar.lsp",
+      "canonical_file_path": "datasets\\raw\\canterbury\\files\\grammar.lsp",
+      "file_size": 3721,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "canterbury"
+      ]
+    },
+    {
+      "canonical_sha256": "1df7e44e4ec9bad952e7716fbdba0a2208665091866ded43407d03ed9ce23c24",
+      "canonical_dataset_id": "snappy_testdata",
+      "canonical_file_name": "kppkn.gtb",
+      "canonical_file_path": "datasets\\raw\\snappy_testdata\\files\\kppkn.gtb",
+      "file_size": 184320,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "snappy_testdata"
+      ]
+    },
+    {
+      "canonical_sha256": "22ce492036b5daafdb50e665f6bc11d7dce4b007c19efe07931b71997be439e7",
+      "canonical_dataset_id": "dynacompress_repo",
+      "canonical_file_name": "ci.yml",
+      "canonical_file_path": "datasets\\raw\\dynacompress_repo\\files\\ci.yml",
+      "file_size": 937,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "dynacompress_repo"
+      ]
+    },
+    {
+      "canonical_sha256": "387877db67fdddbde761c053c4376e0b411b10fd2b126fd8b1249963cb628877",
+      "canonical_dataset_id": "canterbury_misc",
+      "canonical_file_name": "pi.txt",
+      "canonical_file_path": "datasets\\raw\\canterbury_misc\\files\\pi.txt",
+      "file_size": 1000000,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "canterbury_misc"
+      ]
+    },
+    {
+      "canonical_sha256": "387cfeab33f4cca28763f9e04083b3ae68b11c0b67fc7880e5e0ba327b899d87",
+      "canonical_dataset_id": "dynacompress_repo",
+      "canonical_file_name": "security.py",
+      "canonical_file_path": "datasets\\raw\\dynacompress_repo\\files\\security.py",
+      "file_size": 5011,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "dynacompress_repo"
+      ]
+    },
+    {
+      "canonical_sha256": "3d4f627f9d81176a99909fb12ab469df646921677f1a1636c49e8075ef51e636",
+      "canonical_dataset_id": "dynacompress_repo",
+      "canonical_file_name": "training.py",
+      "canonical_file_path": "datasets\\raw\\dynacompress_repo\\files\\training.py",
+      "file_size": 18986,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "dynacompress_repo"
+      ]
+    },
+    {
+      "canonical_sha256": "45f719e8485ed55fc640ade773a40bd154be6c485c3511f1d470b31ac742d337",
+      "canonical_dataset_id": "dynacompress_repo",
+      "canonical_file_name": "benchmarker.py",
+      "canonical_file_path": "datasets\\raw\\dynacompress_repo\\files\\benchmarker.py",
+      "file_size": 14639,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "dynacompress_repo"
+      ]
+    },
+    {
+      "canonical_sha256": "466bb4026930a69cce6d813ad53094b290ab5f003dd672308235f4986e4dbc80",
+      "canonical_dataset_id": "dynacompress_repo",
+      "canonical_file_name": "manifest.py",
+      "canonical_file_path": "datasets\\raw\\dynacompress_repo\\files\\manifest.py",
+      "file_size": 3924,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "dynacompress_repo"
+      ]
+    },
+    {
+      "canonical_sha256": "497634ccb4d6ee7bd987b9392da68efe31107a07c68b09f1fbd9f66a17ead17e",
+      "canonical_dataset_id": "dynacompress_repo",
+      "canonical_file_name": "downloader.py",
+      "canonical_file_path": "datasets\\raw\\dynacompress_repo\\files\\downloader.py",
+      "file_size": 10685,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "dynacompress_repo"
+      ]
+    },
+    {
+      "canonical_sha256": "4be7e3b655e082d4711fd308e785422ca14255eb340770f96b633132e99e0370",
+      "canonical_dataset_id": "dynacompress_repo",
+      "canonical_file_name": "features.py",
+      "canonical_file_path": "datasets\\raw\\dynacompress_repo\\files\\features.py",
+      "file_size": 10995,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "dynacompress_repo"
+      ]
+    },
+    {
+      "canonical_sha256": "4cbce86540bcef439f901c89de486d295aa3848e8c4cbc911561054479e73960",
+      "canonical_dataset_id": "canterbury",
+      "canonical_file_name": "alice29.txt",
+      "canonical_file_path": "datasets\\raw\\canterbury\\files\\alice29.txt",
+      "file_size": 148481,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "canterbury"
+      ]
+    },
+    {
+      "canonical_sha256": "52dfc48edba53fb5776c8694a3f9d8c81560c832812193afbda3dcdf1015cb40",
+      "canonical_dataset_id": "dynacompress_repo",
+      "canonical_file_name": "__main__.py",
+      "canonical_file_path": "datasets\\raw\\dynacompress_repo\\files\\__main__.py",
+      "file_size": 174,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "dynacompress_repo"
+      ]
+    },
+    {
+      "canonical_sha256": "5912445a6d50df1079f022d7e01fa615f5d128d53bad88acbf4f49e62a7ea759",
+      "canonical_dataset_id": "snappy_testdata",
+      "canonical_file_name": "html",
+      "canonical_file_path": "datasets\\raw\\snappy_testdata\\files\\html",
+      "file_size": 102400,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "snappy_testdata"
+      ]
+    },
+    {
+      "canonical_sha256": "60f027179302ca3ad87c58ac90b6be72ec23588aaa7a3b7fe8ecc0f11def3fa3",
+      "canonical_dataset_id": "silesia",
+      "canonical_file_name": "osdb",
+      "canonical_file_path": "datasets\\raw\\silesia\\unpacked\\osdb",
+      "file_size": 10085684,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "silesia"
+      ]
+    },
+    {
+      "canonical_sha256": "60f73a051b7ca35bfec44734b2eed7736cb5c0b7f728beb7b97ade6c5e44849b",
+      "canonical_dataset_id": "snappy_testdata",
+      "canonical_file_name": "paper-100k.pdf",
+      "canonical_file_path": "datasets\\raw\\snappy_testdata\\files\\paper-100k.pdf",
+      "file_size": 102400,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "snappy_testdata"
+      ]
+    },
+    {
+      "canonical_sha256": "61a723f26a91d198d65d0134fa9fda7cd04ac361d5f0e673a1843e5c230acbaf",
+      "canonical_dataset_id": "dynacompress_repo",
+      "canonical_file_name": "exceptions.py",
+      "canonical_file_path": "datasets\\raw\\dynacompress_repo\\files\\exceptions.py",
+      "file_size": 1248,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "dynacompress_repo"
+      ]
+    },
+    {
+      "canonical_sha256": "657fc3764b0c75ac9de9623125705831ebbfbe08fed248df73bc2dc66e2a963b",
+      "canonical_dataset_id": "silesia",
+      "canonical_file_name": "mozilla",
+      "canonical_file_path": "datasets\\raw\\silesia\\unpacked\\mozilla",
+      "file_size": 51220480,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "silesia"
+      ]
+    },
+    {
+      "canonical_sha256": "68637ed52e3e4860174ed2dc0840ac77d5f1a60abbcb13770d5754e3774d53e6",
+      "canonical_dataset_id": "silesia",
+      "canonical_file_name": "mr",
+      "canonical_file_path": "datasets\\raw\\silesia\\unpacked\\mr",
+      "file_size": 9970564,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "silesia"
+      ]
+    },
+    {
+      "canonical_sha256": "6a68f69b26daf09f9dd84f7470368553194a0b294fcfa80f1604efb11143a383",
+      "canonical_dataset_id": "silesia",
+      "canonical_file_name": "webster",
+      "canonical_file_path": "datasets\\raw\\silesia\\unpacked\\webster",
+      "file_size": 41458703,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "silesia"
+      ]
+    },
+    {
+      "canonical_sha256": "6b950afa89bb42ca676dc086cdf181e698fb1a2cdfb4a1ee083dbcd47177a46f",
+      "canonical_dataset_id": "dynacompress_repo",
+      "canonical_file_name": "dictionary.py",
+      "canonical_file_path": "datasets\\raw\\dynacompress_repo\\files\\dictionary.py",
+      "file_size": 4452,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "dynacompress_repo"
+      ]
+    },
+    {
+      "canonical_sha256": "6d1cf22d7cc09b085dfc25ee1a1f3ae0265804c607bc2074ad253bcc82fd81ee",
+      "canonical_dataset_id": "canterbury_artificial",
+      "canonical_file_name": "aaa.txt",
+      "canonical_file_path": "datasets\\raw\\canterbury_artificial\\files\\aaa.txt",
+      "file_size": 100000,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "canterbury_artificial"
+      ]
+    },
+    {
+      "canonical_sha256": "75aa2d37a93cadec152b09470f5ce104ea5f8a80c8a3bc5e818d45f84208de7c",
+      "canonical_dataset_id": "dynacompress_repo",
+      "canonical_file_name": "codecs.py",
+      "canonical_file_path": "datasets\\raw\\dynacompress_repo\\files\\codecs.py",
+      "file_size": 15621,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "dynacompress_repo"
+      ]
+    },
+    {
+      "canonical_sha256": "7a4b1ee6aa419ca362a9bbae383287fe8fee4324c9d6aefa7e94b6d845452ee8",
+      "canonical_dataset_id": "calgary",
+      "canonical_file_name": "paper5",
+      "canonical_file_path": "datasets\\raw\\calgary\\files\\paper5",
+      "file_size": 11954,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "calgary"
+      ]
+    },
+    {
+      "canonical_sha256": "7c2875cd6d06c954240ba644618d1e1f2a167e4541731f019de5b4c1f8080f24",
+      "canonical_dataset_id": "snappy_testdata",
+      "canonical_file_name": "geo.protodata",
+      "canonical_file_path": "datasets\\raw\\snappy_testdata\\files\\geo.protodata",
+      "file_size": 118588,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "snappy_testdata"
+      ]
+    },
+    {
+      "canonical_sha256": "7de9fce1405dc44ae5e6813ed21cd5751e761bd4265655a005d39b9685d1c9ad",
+      "canonical_dataset_id": "silesia",
+      "canonical_file_name": "x-ray",
+      "canonical_file_path": "datasets\\raw\\silesia\\unpacked\\x-ray",
+      "file_size": 8474240,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "silesia"
+      ]
+    },
+    {
+      "canonical_sha256": "7f0482f9774681429eb7021050c17966f6acf19450e170de6611e1ed953d42e8",
+      "canonical_dataset_id": "calgary",
+      "canonical_file_name": "news",
+      "canonical_file_path": "datasets\\raw\\calgary\\files\\news",
+      "file_size": 377109,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "calgary"
+      ]
+    },
+    {
+      "canonical_sha256": "7f498b78f161d81bf4e121e80fa052b491babb64de44b6364304a117db5fbbb3",
+      "canonical_dataset_id": "canterbury",
+      "canonical_file_name": "plrabn12.txt",
+      "canonical_file_path": "datasets\\raw\\canterbury\\files\\plrabn12.txt",
+      "file_size": 471162,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "canterbury"
+      ]
+    },
+    {
+      "canonical_sha256": "85d73e354cc50cec76cb5a50537cf8dc035f8cbb8480f9e1cbe2f7d6c23393c7",
+      "canonical_dataset_id": "canterbury",
+      "canonical_file_name": "fields.c",
+      "canonical_file_path": "datasets\\raw\\canterbury\\files\\fields.c",
+      "file_size": 11150,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "canterbury"
+      ]
+    },
+    {
+      "canonical_sha256": "8b3e7f028bfefaebdd48a791060a1ab11d1ffd9bf27e0d63b15e58dda0deb984",
+      "canonical_dataset_id": "calgary",
+      "canonical_file_name": "obj2",
+      "canonical_file_path": "datasets\\raw\\calgary\\files\\obj2",
+      "file_size": 246814,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "calgary"
+      ]
+    },
+    {
+      "canonical_sha256": "8c06109caffd7e794516e4ed10095b0238ea8df63ed66840907cd4dd23e2cf72",
+      "canonical_dataset_id": "calgary",
+      "canonical_file_name": "obj1",
+      "canonical_file_path": "datasets\\raw\\calgary\\files\\obj1",
+      "file_size": 21504,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "calgary"
+      ]
+    },
+    {
+      "canonical_sha256": "8d9c42d9fa58b5bce1a8b5fae3cc27c9eb7cc7a032bc12a633d44e816497e143",
+      "canonical_dataset_id": "calgary",
+      "canonical_file_name": "paper1",
+      "canonical_file_path": "datasets\\raw\\calgary\\files\\paper1",
+      "file_size": 53161,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "calgary"
+      ]
+    },
+    {
+      "canonical_sha256": "8f38dd101a4e0c0e4acefec93d5da8198db593557e9e0019140e2dff24b1b080",
+      "canonical_dataset_id": "calgary",
+      "canonical_file_name": "paper6",
+      "canonical_file_path": "datasets\\raw\\calgary\\files\\paper6",
+      "file_size": 38105,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "calgary"
+      ]
+    },
+    {
+      "canonical_sha256": "913ff6f45610599020c02f543a0d5a1f46cf772412e25a568b683d23db8c447d",
+      "canonical_dataset_id": "calgary",
+      "canonical_file_name": "geo",
+      "canonical_file_path": "datasets\\raw\\calgary\\files\\geo",
+      "file_size": 102400,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "calgary"
+      ]
+    },
+    {
+      "canonical_sha256": "9388db0cfb71ffbe5687d381819a5ff69cdd992d6931e0cf81a310a1caed0ba0",
+      "canonical_dataset_id": "calgary",
+      "canonical_file_name": "progl",
+      "canonical_file_path": "datasets\\raw\\calgary\\files\\progl",
+      "file_size": 71646,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "calgary"
+      ]
+    },
+    {
+      "canonical_sha256": "938e69e61b3411d8a9e2e630f4265000d810f3dbf66bac58cac19493753526ec",
+      "canonical_dataset_id": "canterbury",
+      "canonical_file_name": "lcet10.txt",
+      "canonical_file_path": "datasets\\raw\\canterbury\\files\\lcet10.txt",
+      "file_size": 419235,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "canterbury"
+      ]
+    },
+    {
+      "canonical_sha256": "93b986ce7d7e361f0d3840f9d531b5f40fb6ca8c14d6d74364150e255f126512",
+      "canonical_dataset_id": "snappy_testdata",
+      "canonical_file_name": "fireworks.jpeg",
+      "canonical_file_path": "datasets\\raw\\snappy_testdata\\files\\fireworks.jpeg",
+      "file_size": 123093,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "snappy_testdata"
+      ]
+    },
+    {
+      "canonical_sha256": "93ba07bc44d8267789c1d911992f40b089ffa2140b4a160fac11ccae9a40e7b2",
+      "canonical_dataset_id": "silesia",
+      "canonical_file_name": "samba",
+      "canonical_file_path": "datasets\\raw\\silesia\\unpacked\\samba",
+      "file_size": 21606400,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "silesia"
+      ]
+    },
+    {
+      "canonical_sha256": "9af47239ca29dfe20e633f80bbbb9a4cc9783d0803d7b2b5626f42e4c3790420",
+      "canonical_dataset_id": "canterbury",
+      "canonical_file_name": "kennedy.xls",
+      "canonical_file_path": "datasets\\raw\\canterbury\\files\\kennedy.xls",
+      "file_size": 1029744,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "canterbury"
+      ]
+    },
+    {
+      "canonical_sha256": "9ffa47cd93bccd732f20e0c304203cfbc1b8a91bedac536e2d8f6051003d9951",
+      "canonical_dataset_id": "calgary",
+      "canonical_file_name": "book1",
+      "canonical_file_path": "datasets\\raw\\calgary\\files\\book1",
+      "file_size": 768771,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "calgary"
+      ]
+    },
+    {
+      "canonical_sha256": "a789c74b7c20c0c4a084e30afcbfbb2789266320b05def02b81eef22e3bd8e70",
+      "canonical_dataset_id": "dynacompress_repo",
+      "canonical_file_name": "pyproject.toml",
+      "canonical_file_path": "datasets\\raw\\dynacompress_repo\\files\\pyproject.toml",
+      "file_size": 1546,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "dynacompress_repo"
+      ]
+    },
+    {
+      "canonical_sha256": "aeecc3ff5b2e497e35fbd2d2190627fff4818dabf7aee9734ac090c21b04739b",
+      "canonical_dataset_id": "calgary",
+      "canonical_file_name": "paper4",
+      "canonical_file_path": "datasets\\raw\\calgary\\files\\paper4",
+      "file_size": 13286,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "calgary"
+      ]
+    },
+    {
+      "canonical_sha256": "af6b9041fdc75c6c4ea0cf02d8f06932697fe5e4de47da1628dc978ca81274dc",
+      "canonical_dataset_id": "dynacompress_repo",
+      "canonical_file_name": "DATASET_INTELLIGENCE.md",
+      "canonical_file_path": "datasets\\raw\\dynacompress_repo\\files\\DATASET_INTELLIGENCE.md",
+      "file_size": 6995,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "dynacompress_repo"
+      ]
+    },
+    {
+      "canonical_sha256": "b24c37886142e11d0ee687db6ab06f936207aa7f2ea1fd1d9a36763c7a507e6a",
+      "canonical_dataset_id": "silesia",
+      "canonical_file_name": "dickens",
+      "canonical_file_path": "datasets\\raw\\silesia\\unpacked\\dickens",
+      "file_size": 10192446,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "silesia"
+      ]
+    },
+    {
+      "canonical_sha256": "b69e0c10b1d1f0ab90427022d8bafc32cd9cd3a1e021a7115736e8c1bf1eaacf",
+      "canonical_dataset_id": "dynacompress_repo",
+      "canonical_file_name": "release.yml",
+      "canonical_file_path": "datasets\\raw\\dynacompress_repo\\files\\release.yml",
+      "file_size": 707,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "dynacompress_repo"
+      ]
+    },
+    {
+      "canonical_sha256": "b9a948ecfe1d5846e3ad75bc58234de4399559a681e0415362e94f07560617cd",
+      "canonical_dataset_id": "dynacompress_repo",
+      "canonical_file_name": "benchmark.py",
+      "canonical_file_path": "datasets\\raw\\dynacompress_repo\\files\\benchmark.py",
+      "file_size": 4409,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "dynacompress_repo"
+      ]
+    },
+    {
+      "canonical_sha256": "bc634ceb27746878af610424e3afd5024f31e06f1f3479deda6cb33a21258bf7",
+      "canonical_dataset_id": "canterbury_artificial",
+      "canonical_file_name": "alphabet.txt",
+      "canonical_file_path": "datasets\\raw\\canterbury_artificial\\files\\alphabet.txt",
+      "file_size": 100000,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "canterbury_artificial"
+      ]
+    },
+    {
+      "canonical_sha256": "be525fe5fd416015e74ba4eba941f8fe5e1cbb873030c53c2b961ed36f53c3e7",
+      "canonical_dataset_id": "dynacompress_repo",
+      "canonical_file_name": "registry.json",
+      "canonical_file_path": "datasets\\raw\\dynacompress_repo\\files\\registry.json",
+      "file_size": 8596,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "dynacompress_repo"
+      ]
+    },
+    {
+      "canonical_sha256": "c0c7b5abe3b617342fcdd0cdc6b73659f96753ab874acff2c8451beb03954bbc",
+      "canonical_dataset_id": "dynacompress_repo",
+      "canonical_file_name": "cli.py",
+      "canonical_file_path": "datasets\\raw\\dynacompress_repo\\files\\cli.py",
+      "file_size": 19383,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "dynacompress_repo"
+      ]
+    },
+    {
+      "canonical_sha256": "c2d0ea2cc59d4c21b7fe43a71499342a00cbe530a1d5548770e91ecd6214adcc",
+      "canonical_dataset_id": "silesia",
+      "canonical_file_name": "sao",
+      "canonical_file_path": "datasets\\raw\\silesia\\unpacked\\sao",
+      "file_size": 7251944,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "silesia"
+      ]
+    },
+    {
+      "canonical_sha256": "c3e1ba94849992147cf68531311cf6512c9032b88f548d3e2d62cb659aef19d8",
+      "canonical_dataset_id": "calgary",
+      "canonical_file_name": "paper3",
+      "canonical_file_path": "datasets\\raw\\calgary\\files\\paper3",
+      "file_size": 46526,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "calgary"
+      ]
+    },
+    {
+      "canonical_sha256": "c58aeb5d2d1e12751d47e7412b45784405fc30a5671b03d480fa05776e183619",
+      "canonical_dataset_id": "canterbury",
+      "canonical_file_name": "xargs.1",
+      "canonical_file_path": "datasets\\raw\\canterbury\\files\\xargs.1",
+      "file_size": 4227,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "canterbury"
+      ]
+    },
+    {
+      "canonical_sha256": "c8538730cf2ce6a243acf3eb299c43d619b5c695d892f4884df796c13081fdf8",
+      "canonical_dataset_id": "calgary",
+      "canonical_file_name": "book2",
+      "canonical_file_path": "datasets\\raw\\calgary\\files\\book2",
+      "file_size": 610856,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "calgary"
+      ]
+    },
+    {
+      "canonical_sha256": "ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb",
+      "canonical_dataset_id": "canterbury_artificial",
+      "canonical_file_name": "a.txt",
+      "canonical_file_path": "datasets\\raw\\canterbury_artificial\\files\\a.txt",
+      "file_size": 1,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "canterbury_artificial"
+      ]
+    },
+    {
+      "canonical_sha256": "ce3b0ceece9a0c0f66a352fd65b87a8e06357b136e99a2a85fcb3b0689ff6671",
+      "canonical_dataset_id": "snappy_testdata",
+      "canonical_file_name": "html_x_4",
+      "canonical_file_path": "datasets\\raw\\snappy_testdata\\files\\html_x_4",
+      "file_size": 409600,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "snappy_testdata"
+      ]
+    },
+    {
+      "canonical_sha256": "d0cd70ab5f7381a8584b25fa73b3608571a17ee1042cc5c546f63b904614d1bc",
+      "canonical_dataset_id": "calgary",
+      "canonical_file_name": "progp",
+      "canonical_file_path": "datasets\\raw\\calgary\\files\\progp",
+      "file_size": 49379,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "calgary"
+      ]
+    },
+    {
+      "canonical_sha256": "dc4b9cf68094c632a920f4e76d0a0a8b9617b624c36928ca46a5d29798c5bbbe",
+      "canonical_dataset_id": "calgary",
+      "canonical_file_name": "paper2",
+      "canonical_file_path": "datasets\\raw\\calgary\\files\\paper2",
+      "file_size": 82199,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "calgary"
+      ]
+    },
+    {
+      "canonical_sha256": "e0cd21cef5b6c4069461e949be100080c3ce887de6f1dd8626c480528efaaf61",
+      "canonical_dataset_id": "canterbury",
+      "canonical_file_name": "cp.html",
+      "canonical_file_path": "datasets\\raw\\canterbury\\files\\cp.html",
+      "file_size": 24603,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "canterbury"
+      ]
+    },
+    {
+      "canonical_sha256": "e7ee013880d34dd5208283d0d3d91b07f442e067454276095ded14f322a656eb",
+      "canonical_dataset_id": "silesia",
+      "canonical_file_name": "ooffice",
+      "canonical_file_path": "datasets\\raw\\silesia\\unpacked\\ooffice",
+      "file_size": 6152192,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "silesia"
+      ]
+    },
+    {
+      "canonical_sha256": "eaa3526fe53859f34ecdf255712f9ecf0b2c903451d4755b2edaa2e2599cb0fc",
+      "canonical_dataset_id": "canterbury",
+      "canonical_file_name": "asyoulik.txt",
+      "canonical_file_path": "datasets\\raw\\canterbury\\files\\asyoulik.txt",
+      "file_size": 125179,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "canterbury"
+      ]
+    },
+    {
+      "canonical_sha256": "eb91330029fc72507ea66f75b637ecba5ef0d248c82ff4e11de1193989c0135b",
+      "canonical_dataset_id": "dynacompress_repo",
+      "canonical_file_name": "dynacompress____init__.py",
+      "canonical_file_path": "datasets\\raw\\dynacompress_repo\\files\\dynacompress____init__.py",
+      "file_size": 1131,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "dynacompress_repo"
+      ]
+    },
+    {
+      "canonical_sha256": "ee5733cd76ecc2f9d8ff156adc3c02a7a851051dcf43a2d56ff4ee4ff606bdb3",
+      "canonical_dataset_id": "canterbury",
+      "canonical_file_name": "sum",
+      "canonical_file_path": "datasets\\raw\\canterbury\\files\\sum",
+      "file_size": 38240,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "canterbury"
+      ]
+    },
+    {
+      "canonical_sha256": "ee73fe813748b8b663f6d9ec2ad7f3f910a5f48467ed045fdf2d58dbc265ca2d",
+      "canonical_dataset_id": "dynacompress_repo",
+      "canonical_file_name": "registry.py",
+      "canonical_file_path": "datasets\\raw\\dynacompress_repo\\files\\registry.py",
+      "file_size": 8051,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "dynacompress_repo"
+      ]
+    },
+    {
+      "canonical_sha256": "f182e3532c05a50572f443e0d234480a6db8fabd6745701ab6d2b184f1ec1017",
+      "canonical_dataset_id": "dynacompress_repo",
+      "canonical_file_name": "engine.py",
+      "canonical_file_path": "datasets\\raw\\dynacompress_repo\\files\\engine.py",
+      "file_size": 15592,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "dynacompress_repo"
+      ]
+    },
+    {
+      "canonical_sha256": "f939ba0ca704df5e4665fca1d934411c856cf4409898c276ed26a3e591729201",
+      "canonical_dataset_id": "canterbury_artificial",
+      "canonical_file_name": "random.txt",
+      "canonical_file_path": "datasets\\raw\\canterbury_artificial\\files\\random.txt",
+      "file_size": 100000,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "canterbury_artificial"
+      ]
+    },
+    {
+      "canonical_sha256": "fc5aeedc6c1399de8163c3b545cda5bb9001cd6259592842d2a729f0c384cf6c",
+      "canonical_dataset_id": "dynacompress_repo",
+      "canonical_file_name": "README.md",
+      "canonical_file_path": "datasets\\raw\\dynacompress_repo\\files\\README.md",
+      "file_size": 2219,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "dynacompress_repo"
+      ]
+    },
+    {
+      "canonical_sha256": "fc63a31770947b8c2062d3b19ca94c00485a232bb91b502021948fee983e1635",
+      "canonical_dataset_id": "silesia",
+      "canonical_file_name": "nci",
+      "canonical_file_path": "datasets\\raw\\silesia\\unpacked\\nci",
+      "file_size": 33553445,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "silesia"
+      ]
+    },
+    {
+      "canonical_sha256": "fc92f6a0a13687b6e3cb56e9e848d3a72ef15d7f5cd713bc3075ff3f414eda81",
+      "canonical_dataset_id": "dynacompress_repo",
+      "canonical_file_name": "strategy.py",
+      "canonical_file_path": "datasets\\raw\\dynacompress_repo\\files\\strategy.py",
+      "file_size": 6084,
+      "occurrence_count": 1,
+      "datasets_seen": [
+        "dynacompress_repo"
+      ]
+    }
+  ],
+  "duplicates": [
+    {
+      "canonical_sha256": "0ec3a75089bb52342813496b17e51377bc9eba3cb519a444d67025354841d650",
+      "primary_dataset_id": "calgary",
+      "primary_file_name": "pic",
+      "duplicate_dataset_id": "canterbury",
+      "duplicate_file_name": "ptt5",
+      "duplicate_file_path": "datasets\\raw\\canterbury\\files\\ptt5"
+    }
+  ]
+}

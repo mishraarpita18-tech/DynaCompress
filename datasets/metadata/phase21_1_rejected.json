@@ -1,0 +1,28 @@
+[
+  {
+    "repo_id": "pallets_flask",
+    "orig_path": "flask-main/tests/test_apps/cliapp/inner1/inner2/__init__.py",
+    "reason": "empty_file"
+  },
+  {
+    "repo_id": "pallets_flask",
+    "orig_path": "flask-main/tests/test_apps/cliapp/__init__.py",
+    "reason": "empty_file"
+  },
+  {
+    "repo_id": "pallets_flask",
+    "orig_path": "flask-main/LICENSE.txt",
+    "sha256": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea",
+    "reason": "duplicate_sha256"
+  },
+  {
+    "repo_id": "pallets_flask",
+    "orig_path": "flask-main/tests/test_apps/blueprintapp/apps/__init__.py",
+    "reason": "empty_file"
+  },
+  {
+    "repo_id": "psf_requests",
+    "orig_path": "requests-main/tests/testserver/__init__.py",
+    "reason": "empty_file"
+  }
+]

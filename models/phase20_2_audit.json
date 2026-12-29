@@ -1,0 +1,122 @@
+{
+  "schema_version": "2.2",
+  "timestamp_utc": "2026-12-29T14:03:50.097682+00:00",
+  "random_seed": 42,
+  "dataset_version": "phase18_full18 + synthetic_modern_v1 (1,944 obs, 108 files)",
+  "file_size_in_features": true,
+  "baseline_train_mean_all": {
+    "n_obs": 1944,
+    "mae": 0.5724,
+    "medae": 0.2752,
+    "rmse": 3.165,
+    "r2": -0.0142,
+    "mean_signed_err": -0.0013,
+    "pct_within_0_05": 5.6,
+    "pct_within_0_10": 13.0
+  },
+  "log1p_all": {
+    "n_obs": 1944,
+    "mae": 12.4337,
+    "medae": 0.0368,
+    "rmse": 129.4854,
+    "r2": -1696.6204,
+    "mean_signed_err": 12.3038,
+    "pct_within_0_05": 53.7,
+    "pct_within_0_10": 72.6
+  },
+  "by_size_bucket_log1p": {
+    "tiny_<10KB": {
+      "n_obs": 576,
+      "mae": 41.7178,
+      "medae": 0.0324,
+      "rmse": 237.8796,
+      "r2": -1732.846,
+      "mean_signed_err": 41.6992,
+      "pct_within_0_05": 55.2,
+      "pct_within_0_10": 76.6
+    },
+    "small_10-100KB": {
+      "n_obs": 594,
+      "mae": 0.0539,
+      "medae": 0.0134,
+      "rmse": 0.1371,
+      "r2": 0.5801,
+      "mean_signed_err": -0.0152,
+      "pct_within_0_05": 70.2,
+      "pct_within_0_10": 88.9
+    },
+    "medium_100KB-1MB": {
+      "n_obs": 594,
+      "mae": 0.1178,
+      "medae": 0.0605,
+      "rmse": 0.203,
+      "r2": 0.5342,
+      "mean_signed_err": -0.092,
+      "pct_within_0_05": 47.5,
+      "pct_within_0_10": 61.6
+    },
+    "large_1-10MB": {
+      "n_obs": 144,
+      "mae": 0.2311,
+      "medae": 0.1446,
+      "rmse": 0.3001,
+      "r2": -0.7557,
+      "mean_signed_err": -0.2089,
+      "pct_within_0_05": 17.4,
+      "pct_within_0_10": 41.0
+    },
+    "very_large_>10MB": {
+      "n_obs": 36,
+      "mae": 0.1762,
+      "medae": 0.1748,
+      "rmse": 0.2142,
+      "r2": -12.2768,
+      "mean_signed_err": -0.1762,
+      "pct_within_0_05": 5.6,
+      "pct_within_0_10": 47.2
+    }
+  },
+  "by_content_type_log1p": {
+    "text": {
+      "n_obs": 1548,
+      "mae": 15.5377,
+      "medae": 0.013,
+      "rmse": 145.1051,
+      "r2": -1700.229,
+      "mean_signed_err": 15.4673,
+      "pct_within_0_05": 63.3,
+      "pct_within_0_10": 81.8
+    },
+    "binary": {
+      "n_obs": 396,
+      "mae": 0.2997,
+      "medae": 0.1672,
+      "rmse": 0.5163,
+      "r2": -1.6279,
+      "mean_signed_err": -0.0627,
+      "pct_within_0_05": 16.2,
+      "pct_within_0_10": 36.6
+    }
+  },
+  "peak_memory_investigation": {
+    "log_space_r2": 0.9987,
+    "bytes_r2": 0.9998,
+    "bytes_mae_mb": 0.072,
+    "unique_codecs": [
+      "brotli",
+      "bz2",
+      "gzip",
+      "lzma",
+      "zstd"
+    ],
+    "top_features_driving_memory_r2": {
+      "codec_id": 0.7503,
+      "level": 0.2051,
+      "file_size": 0.0226,
+      "chunk_count": 0.0211,
+      "unique_byte_count": 0.0001,
+      "repetition_score": 0.0001
+    },
+    "explanation": "High peak-memory R\u00b2 is expected and legitimate: Python tracemalloc peak memory is deterministically governed by codec_id, compression level (e.g., LZMA dict size, BZ2 block size), and fixed 1 MiB streaming buffer size."
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "schema_version": "1.0",
+  "timestamp_utc": "2026-12-29T13:46:20.520325+00:00",
+  "test_files": 15,
+  "diagnostics": {
+    "rule_based_exact_label_acc": 0.0,
+    "rule_based_codec_family_acc": 0.7333,
+    "reason_rule_based_exact_zero": "strategy.py balanced mode returns zstd:6 for all compressible files; 0/15 held-out test files had zstd:6 as exact BALANCED winner (11/15 were zstd:1 or zstd:3 \u2014 same codec family).",
+    "balanced_oracle_outcomes": {
+      "mean_compression_ratio": 0.4072,
+      "mean_compress_mbps": 160.33,
+      "mean_decompress_mbps": 150.48,
+      "mean_peak_memory_bytes": 8790408
+    },
+    "min_ratio_oracle_outcomes": {
+      "mean_compression_ratio": 0.3295,
+      "mean_compress_mbps": 9.96,
+      "mean_decompress_mbps": 22.9,
+      "mean_peak_memory_bytes": 58668526
+    }
+  },
+  "codec_family_comparison": {
+    "random_forest_family": {
+      "accuracy": 0.5333,
+      "macro_f1": 0.3194,
+      "weighted_f1": 0.6037,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          1,
+          7
+        ]
+      ],
+      "labels": [
+        "brotli",
+        "bz2",
+        "gzip",
+        "lzma",
+        "zstd"
+      ],
+      "latency_ms_per_file": 0.7328
+    },
+    "gradient_boosting_family": {
+      "accuracy": 0.4667,
+      "macro_f1": 0.2479,
+      "weighted_f1": 0.5557,
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          3,
+          0,
+          6
+        ]
+      ],
+      "labels": [
+        "brotli",
+        "bz2",
+        "gzip",
+        "lzma",
+        "zstd"
+      ],
+      "latency_ms_per_file": 0.0624
+    },
+    "rule_based_family": {
+      "accuracy": 0.7333,
+      "macro_f1": 0.176,
+      "weighted_f1": 0.6453,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          11
+        ]
+      ],
+      "labels": [
+        "brotli",
+        "bz2",
+        "gzip",
+        "lzma",
+        "zstd"
+      ]
+    },
+    "orig_9class_rf_as_family": {
+      "accuracy": 0.3333,
+      "macro_f1": 0.1889,
+      "weighted_f1": 0.4207,
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          3,
+          0,
+          4
+        ]
+      ],
+      "labels": [
+        "brotli",
+        "bz2",
+        "gzip",
+        "lzma",
+        "zstd"
+      ]
+    },
+    "orig_9class_gb_as_family": {
+      "accuracy": 0.4,
+      "macro_f1": 0.1765,
+      "weighted_f1": 0.5176,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          3,
+          0,
+          6
+        ]
+      ],
+      "labels": [
+        "brotli",
+        "bz2",
+        "gzip",
+        "lzma",
+        "zstd"
+      ]
+    }
+  },
+  "end_to_end_compression_outcomes": {
+    "rule_based_zstd6": {
+      "mean_compression_ratio": 0.3838,
+      "mean_compress_mbps": 53.78,
+      "mean_decompress_mbps": 133.71,
+      "mean_peak_memory_bytes": 2120183
+    },
+    "orig_rf_9class": {
+      "mean_compression_ratio": 0.4356,
+      "mean_compress_mbps": 120.06,
+      "mean_decompress_mbps": 121.6,
+      "mean_peak_memory_bytes": 3651849
+    },
+    "orig_gb_9class": {
+      "mean_compression_ratio": 0.4234,
+      "mean_compress_mbps": 105.06,
+      "mean_decompress_mbps": 137.97,
+      "mean_peak_memory_bytes": 3206120
+    },
+    "hierarchical_rf": {
+      "mean_compression_ratio": 0.4147,
+      "mean_compress_mbps": 127.12,
+      "mean_decompress_mbps": 104.92,
+      "mean_peak_memory_bytes": 4146449
+    },
+    "balanced_oracle": {
+      "mean_compression_ratio": 0.4072,
+      "mean_compress_mbps": 160.33,
+      "mean_decompress_mbps": 150.48,
+      "mean_peak_memory_bytes": 8790408
+    },
+    "min_ratio_oracle": {
+      "mean_compression_ratio": 0.3295,
+      "mean_compress_mbps": 9.96,
+      "mean_decompress_mbps": 22.9,
+      "mean_peak_memory_bytes": 58668526
+    }
+  },
+  "hierarchical_exact_label_acc": 0.3333,
+  "stage2_trained_families": [
+    "brotli",
+    "zstd"
+  ]
+}

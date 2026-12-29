@@ -1,0 +1,37 @@
+{
+  "model_name": "random_forest",
+  "version": "0.1.0",
+  "random_seed": 42,
+  "params": {
+    "n_estimators": 100,
+    "max_depth": null
+  },
+  "feature_schema": [
+    "file_size",
+    "shannon_entropy",
+    "sample_entropy",
+    "text_ratio",
+    "printable_ratio",
+    "newline_frequency",
+    "unique_byte_count",
+    "byte_dist_max_freq",
+    "byte_dist_std",
+    "repetition_score",
+    "chunk_count",
+    "chunk_entropy_mean",
+    "chunk_entropy_std",
+    "chunk_entropy_min",
+    "chunk_entropy_max",
+    "alpha_ratio",
+    "digit_ratio",
+    "whitespace_ratio",
+    "punctuation_ratio",
+    "null_byte_ratio",
+    "is_likely_text",
+    "avg_line_length",
+    "bigram_unique_ratio",
+    "byte_entropy_ratio_to_max"
+  ],
+  "dataset_manifest": "datasets/training_data/phase18/phase18_quality_report.json",
+  "timestamp_utc": "2026-12-29T13:43:24.182832+00:00"
+}

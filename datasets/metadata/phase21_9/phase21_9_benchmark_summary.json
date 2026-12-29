@@ -1,0 +1,13 @@
+{
+  "phase": "21.9",
+  "files_benchmarked": 72,
+  "total_observations": 1296,
+  "sha256_verified": 1296,
+  "sha256_failed": 0,
+  "warmup": 1,
+  "repeats": 2,
+  "separate_memory_pass": true,
+  "elapsed_seconds": 31.33,
+  "cold_load_ms": 210.1,
+  "mean_warm_pred_ms_per_file": 14.38
+}

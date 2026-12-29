@@ -1,0 +1,67 @@
+{
+  "schema_version": "2.0",
+  "timestamp_utc": "2026-12-29T13:51:04.192597+00:00",
+  "random_seed": 42,
+  "target_500_files_met": false,
+  "actual_full18_unique_files": 108,
+  "total_full18_observations": 1944,
+  "synthetic_files_added": 36,
+  "best_regressor_family": "extra_trees",
+  "group_kfold_5_metrics": {
+    "random_forest": {
+      "ratio_mae": 0.6124,
+      "ratio_rmse": 4.4414,
+      "ratio_r2": -0.9972,
+      "comp_speed_mae_mbps": 5.98,
+      "comp_speed_r2": 0.8028
+    },
+    "extra_trees": {
+      "ratio_mae": 0.5177,
+      "ratio_rmse": 4.3724,
+      "ratio_r2": -0.9357,
+      "comp_speed_mae_mbps": 5.78,
+      "comp_speed_r2": 0.8422
+    },
+    "gradient_boosting": {
+      "ratio_mae": 0.5557,
+      "ratio_rmse": 4.3666,
+      "ratio_r2": -0.9306,
+      "comp_speed_mae_mbps": 7.76,
+      "comp_speed_r2": 0.8072
+    },
+    "hist_gradient_boosting": {
+      "ratio_mae": 0.8916,
+      "ratio_rmse": 3.8833,
+      "ratio_r2": -0.5268,
+      "comp_speed_mae_mbps": 6.97,
+      "comp_speed_r2": 0.8207
+    }
+  },
+  "optimizer_demo_file": "urls.10K",
+  "optimizer_demo_choices": {
+    "FAST": {
+      "codec": "zstd",
+      "level": 1,
+      "pred_ratio": 0.296559,
+      "pred_comp_mbps": 153.2372,
+      "pred_decomp_mbps": 53.517,
+      "utility_score": 0.9621
+    },
+    "BALANCED": {
+      "codec": "zstd",
+      "level": 1,
+      "pred_ratio": 0.296559,
+      "pred_comp_mbps": 153.2372,
+      "pred_decomp_mbps": 53.517,
+      "utility_score": 0.8105
+    },
+    "MAX": {
+      "codec": "lzma",
+      "level": 6,
+      "pred_ratio": 0.215381,
+      "pred_comp_mbps": 3.1743,
+      "pred_decomp_mbps": 22.8572,
+      "utility_score": 0.873427
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": "21.7",
+  "timestamp_utc": "2026-12-29T16:04:01.855602+00:00",
+  "total_acquired_ge_10kb": 85,
+  "rejected_duplicates": 1,
+  "repos": {
+    "apache_arrow_testing": 3,
+    "json_schema_test_suite": 25,
+    "mdn_data": 10,
+    "plotly_datasets": 30,
+    "seaborn_data": 17
+  },
+  "eval_sample_files": 27,
+  "eval_sample_obs": 486,
+  "cold_load_ms": 317.32,
+  "mean_pred_ms_per_file": 15.01,
+  "generalization_metrics": {
+    "ratio_mae": 0.0446,
+    "ratio_medae": 0.0315,
+    "ratio_rmse": 0.0606,
+    "ratio_r2": 0.8735,
+    "comp_speed_mae": 6.167,
+    "comp_speed_r2": 0.5418
+  },
+  "by_extension": {
+    ".csv": {
+      "n_obs": 252,
+      "mae": 0.0616,
+      "medae": 0.046,
+      "r2": 0.7503
+    },
+    ".json": {
+      "n_obs": 216,
+      "mae": 0.0245,
+      "medae": 0.0209,
+      "r2": 0.6953
+    },
+    ".md": {
+      "n_obs": 18,
+      "mae": 0.0492,
+      "medae": 0.049,
+      "r2": -1.3483
+    }
+  },
+  "paired_balanced_ci95": {
+    "ratio_diff_ml_minus_rule": [
+      0.0001,
+      0.0099
+    ],
+    "comp_speed_diff_ml_minus_rule": [
+      2.4604,
+      10.9875
+    ]
+  },
+  "end_to_end_comparison": {
+    "rule_fast": {
+      "mean_ratio": 0.2889,
+      "mean_comp_mbps": 23.2,
+      "mean_decomp_mbps": 5.57
+    },
+    "ml_fast": {
+      "mean_ratio": 0.3177,
+      "mean_comp_mbps": 27.93,
+      "mean_decomp_mbps": 4.37
+    },
+    "rule_balanced": {
+      "mean_ratio": 0.2749,
+      "mean_comp_mbps": 12.82,
+      "mean_decomp_mbps": 5.36
+    },
+    "ml_balanced": {
+      "mean_ratio": 0.2796,
+      "mean_comp_mbps": 19.11,
+      "mean_decomp_mbps": 4.36
+    },
+    "rule_max": {
+      "mean_ratio": 0.2678,
+      "mean_comp_mbps": 4.84,
+      "mean_decomp_mbps": 5.88
+    },
+    "ml_max": {
+      "mean_ratio": 0.2704,
+      "mean_comp_mbps": 10.36,
+      "mean_decomp_mbps": 4.13
+    }
+  }
+}

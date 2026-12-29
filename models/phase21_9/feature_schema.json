@@ -1,0 +1,101 @@
+{
+  "schema_version": "21.9_reconstructed_from_phase21_4",
+  "extraction_source": "src/dynacompress/intelligence/ml_predictor.py (FEATURE_SCHEMA, extract_feature_vector)",
+  "runtime_source": "src/dynacompress/cli.py (_resolve_ml_experimental)",
+  "feature_count": 26,
+  "base_feature_count": 24,
+  "ordered_feature_names": [
+    "file_size",
+    "shannon_entropy",
+    "sample_entropy",
+    "text_ratio",
+    "printable_ratio",
+    "newline_frequency",
+    "unique_byte_count",
+    "byte_dist_max_freq",
+    "byte_dist_std",
+    "repetition_score",
+    "chunk_count",
+    "chunk_entropy_mean",
+    "chunk_entropy_std",
+    "chunk_entropy_min",
+    "chunk_entropy_max",
+    "alpha_ratio",
+    "digit_ratio",
+    "whitespace_ratio",
+    "punctuation_ratio",
+    "null_byte_ratio",
+    "is_likely_text",
+    "avg_line_length",
+    "bigram_unique_ratio",
+    "byte_entropy_ratio_to_max",
+    "codec_id",
+    "level"
+  ],
+  "dtypes": {
+    "file_size": "float64",
+    "shannon_entropy": "float64",
+    "sample_entropy": "float64",
+    "text_ratio": "float64",
+    "printable_ratio": "float64",
+    "newline_frequency": "float64",
+    "unique_byte_count": "float64",
+    "byte_dist_max_freq": "float64",
+    "byte_dist_std": "float64",
+    "repetition_score": "float64",
+    "chunk_count": "float64",
+    "chunk_entropy_mean": "float64",
+    "chunk_entropy_std": "float64",
+    "chunk_entropy_min": "float64",
+    "chunk_entropy_max": "float64",
+    "alpha_ratio": "float64",
+    "digit_ratio": "float64",
+    "whitespace_ratio": "float64",
+    "punctuation_ratio": "float64",
+    "null_byte_ratio": "float64",
+    "is_likely_text": "float64",
+    "avg_line_length": "float64",
+    "bigram_unique_ratio": "float64",
+    "byte_entropy_ratio_to_max": "float64",
+    "codec_id": "float64",
+    "level": "float64"
+  },
+  "missing_value_handling": "Default 0.0 / raise KeyError on missing required feature in extract_feature_vector",
+  "categorical_encoding": {
+    "codec_id": {
+      "gzip": 0,
+      "bz2": 1,
+      "lzma": 2,
+      "zstd": 3,
+      "brotli": 4
+    }
+  },
+  "schema_sha256": "7f87d84392518df00cad6156e3c7e4ff76336a1307b95cb5c64ea5a00176c2e2",
+  "model_compatibility": {
+    "log1p_bytes": {
+      "n_features_in": 26,
+      "matches_reconstructed_schema": true,
+      "dummy_prediction": 4.22106,
+      "is_finite": true
+    },
+    "comp_speed": {
+      "n_features_in": 26,
+      "matches_reconstructed_schema": true,
+      "dummy_prediction": 0.217872,
+      "is_finite": true
+    },
+    "decomp_speed": {
+      "n_features_in": 26,
+      "matches_reconstructed_schema": true,
+      "dummy_prediction": -0.108918,
+      "is_finite": true
+    },
+    "log1p_memory": {
+      "n_features_in": 26,
+      "matches_reconstructed_schema": true,
+      "dummy_prediction": 12.552525,
+      "is_finite": true
+    }
+  },
+  "cold_load_ms": 210.1
+}

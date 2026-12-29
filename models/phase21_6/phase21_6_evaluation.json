@@ -1,0 +1,54 @@
+{
+  "timestamp_utc": "2026-12-29T15:54:06.277824+00:00",
+  "total_acquired_ge_10kb": 121,
+  "repos": {
+    "axios_axios": 25,
+    "encode_httpx": 24,
+    "fastapi_fastapi": 25,
+    "pallets_click": 25,
+    "pallets_jinja": 22
+  },
+  "eval_sample_files": 30,
+  "eval_sample_obs": 540,
+  "cold_load_ms": 302.33,
+  "mean_pred_ms_per_file": 13.77,
+  "generalization_metrics": {
+    "ratio_mae": 0.0342,
+    "ratio_rmse": 0.0446,
+    "ratio_r2": 0.6999,
+    "comp_speed_mae": 2.389,
+    "comp_speed_r2": 0.6345
+  },
+  "end_to_end_comparison": {
+    "rule_fast": {
+      "mean_ratio": 0.2874,
+      "mean_comp_mbps": 8.25,
+      "mean_decomp_mbps": 1.38
+    },
+    "ml_fast": {
+      "mean_ratio": 0.2951,
+      "mean_comp_mbps": 11.31,
+      "mean_decomp_mbps": 1.4
+    },
+    "rule_balanced": {
+      "mean_ratio": 0.2715,
+      "mean_comp_mbps": 5.73,
+      "mean_decomp_mbps": 1.29
+    },
+    "ml_balanced": {
+      "mean_ratio": 0.2656,
+      "mean_comp_mbps": 8.1,
+      "mean_decomp_mbps": 1.42
+    },
+    "rule_max": {
+      "mean_ratio": 0.2523,
+      "mean_comp_mbps": 2.22,
+      "mean_decomp_mbps": 1.56
+    },
+    "ml_max": {
+      "mean_ratio": 0.2557,
+      "mean_comp_mbps": 5.95,
+      "mean_decomp_mbps": 1.25
+    }
+  }
+}

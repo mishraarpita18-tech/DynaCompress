@@ -1,0 +1,1216 @@
+{
+  "schema_version": "21.6",
+  "total_files": 121,
+  "files": [
+    {
+      "repo_id": "pallets_click",
+      "official_url": "https://github.com/pallets/click",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_click\\files\\b88afb744193_utils.md",
+      "extension": ".md",
+      "size_bytes": 11989,
+      "sha256": "b88afb744193f6bfb639b250192bd11e8cd1e3e332dfc1762b8eab6d12e27a5a",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_click",
+      "official_url": "https://github.com/pallets/click",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_click\\files\\cdc88068e0a2_core.py",
+      "extension": ".py",
+      "size_bytes": 173671,
+      "sha256": "cdc88068e0a2f3bf0d6699baf17706a7b77aa83099fd9c306a111814e88f01fd",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_click",
+      "official_url": "https://github.com/pallets/click",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_click\\files\\b142f452bf16_documentation.md",
+      "extension": ".md",
+      "size_bytes": 10461,
+      "sha256": "b142f452bf169a1aa395cddee7c3ba4b25e8eb3c354ca49897488b6240788f12",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_click",
+      "official_url": "https://github.com/pallets/click",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_click\\files\\486939cc3f24_utils.py",
+      "extension": ".py",
+      "size_bytes": 19304,
+      "sha256": "486939cc3f247cdab64de1fb13a16c200465b80e6ef4036e3857b3af6cdfa709",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_click",
+      "official_url": "https://github.com/pallets/click",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_click\\files\\459acc4fc324_test_termui.py",
+      "extension": ".py",
+      "size_bytes": 25583,
+      "sha256": "459acc4fc32432a956a70c7a9aee3b7ffe2a08869f4d02ed141674fe56810a6f",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_click",
+      "official_url": "https://github.com/pallets/click",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_click\\files\\9636b1cf910f_test_basic.py",
+      "extension": ".py",
+      "size_bytes": 29510,
+      "sha256": "9636b1cf910f90b6ca6da74450763ac707cad4fcf584a0246b08a72b09418ecd",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_click",
+      "official_url": "https://github.com/pallets/click",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_click\\files\\5e417bc782b3_test_shell_completion.py",
+      "extension": ".py",
+      "size_bytes": 16564,
+      "sha256": "5e417bc782b3da64e2fd6e05c769074daad60d7ace13ff80a7012896fe149b52",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_click",
+      "official_url": "https://github.com/pallets/click",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_click\\files\\10396cbb49fe_shell_completion.py",
+      "extension": ".py",
+      "size_bytes": 26236,
+      "sha256": "10396cbb49fe6f9dc1919b84df6c605f694e5b12389cf6ac83a0ea5dce847308",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_click",
+      "official_url": "https://github.com/pallets/click",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_click\\files\\3da8adaadbf5_test_formatting.py",
+      "extension": ".py",
+      "size_bytes": 12114,
+      "sha256": "3da8adaadbf5a628640c898aa4b217b266546b0c85e5fbdfd979de87a77da7ec",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_click",
+      "official_url": "https://github.com/pallets/click",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_click\\files\\659f1ad12141_test_context.py",
+      "extension": ".py",
+      "size_bytes": 17772,
+      "sha256": "659f1ad12141774916c0a9ea51bd09cf0589b34b56e720fed82e26abaca49e82",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_click",
+      "official_url": "https://github.com/pallets/click",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_click\\files\\1ef498df81b8_exceptions.py",
+      "extension": ".py",
+      "size_bytes": 11862,
+      "sha256": "1ef498df81b86ae8ff6d8451f3e4fc094f09c2aff5f8e72c454e1ecdfa337849",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_click",
+      "official_url": "https://github.com/pallets/click",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_click\\files\\2aae3b49f6ec__compat.py",
+      "extension": ".py",
+      "size_bytes": 17376,
+      "sha256": "2aae3b49f6ecd783cf2f7d7c55bdd4b45b2349bc608699c4216a7514e39f8432",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_click",
+      "official_url": "https://github.com/pallets/click",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_click\\files\\90145b0d068e__termui_impl.py",
+      "extension": ".py",
+      "size_bytes": 32689,
+      "sha256": "90145b0d068e9a0f595e2c212aa162a185c7de24738bca854cf523f54c1a1687",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_click",
+      "official_url": "https://github.com/pallets/click",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_click\\files\\03486c2f5dbb_test_info_dict.py",
+      "extension": ".py",
+      "size_bytes": 10248,
+      "sha256": "03486c2f5dbbe6e82307d491cd9005d06ccf324d3e015fee73a64660a3460235",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_click",
+      "official_url": "https://github.com/pallets/click",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_click\\files\\20136f991273_shell-completion.md",
+      "extension": ".md",
+      "size_bytes": 10297,
+      "sha256": "20136f99127352a4f1e5efaa0805c670589de9c293df64c74a504ed1558f5166",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_click",
+      "official_url": "https://github.com/pallets/click",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_click\\files\\896fe567765a_types.py",
+      "extension": ".py",
+      "size_bytes": 46667,
+      "sha256": "896fe567765a5e978ee0930513049c8b6d008b67a87ac0e53f656f8b560ed434",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_click",
+      "official_url": "https://github.com/pallets/click",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_click\\files\\2e331a38e760_test_stream_lifecycle.py",
+      "extension": ".py",
+      "size_bytes": 13227,
+      "sha256": "2e331a38e76097497530369d1c9ff78329f727805532be0db0e8a2727a9bef23",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_click",
+      "official_url": "https://github.com/pallets/click",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_click\\files\\9d2ac134da8f_faqs.md",
+      "extension": ".md",
+      "size_bytes": 12085,
+      "sha256": "9d2ac134da8f815d50822de2e908b0c70230c5639eb70d40d8c63fab06fa2ddb",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_click",
+      "official_url": "https://github.com/pallets/click",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_click\\files\\1a5b413abc13_test_defaults.py",
+      "extension": ".py",
+      "size_bytes": 17732,
+      "sha256": "1a5b413abc1350e9d388f3a340015306ee8a74a7b6c0d229fed40f4a59ee9f0b",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_click",
+      "official_url": "https://github.com/pallets/click",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_click\\files\\b74dd1beb111_CHANGES.md",
+      "extension": ".md",
+      "size_bytes": 76912,
+      "sha256": "b74dd1beb111c2395029785ee18716c34cef9ba1d4eedab38a94b51903ef6fa8",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_click",
+      "official_url": "https://github.com/pallets/click",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_click\\files\\e58321110bda_test_Option.py",
+      "extension": ".py",
+      "size_bytes": 11159,
+      "sha256": "e58321110bdab235edf9eddfe7037d8b5b1b753f2db64e6c78f0387b47bff565",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_click",
+      "official_url": "https://github.com/pallets/click",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_click\\files\\f4d01d31413d_decorators.py",
+      "extension": ".py",
+      "size_bytes": 21676,
+      "sha256": "f4d01d31413df715c3573d4879ab82fd280ef048fc4ffdacf093c6c506ee6965",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_click",
+      "official_url": "https://github.com/pallets/click",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_click\\files\\1ddffd5b5a4e_testing.py",
+      "extension": ".py",
+      "size_bytes": 27268,
+      "sha256": "1ddffd5b5a4ed00dfc7fb1a4e19cfb5737f249e3a150bfa1d436029168f74380",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_click",
+      "official_url": "https://github.com/pallets/click",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_click\\files\\4a40e68a3925_commands-and-groups.md",
+      "extension": ".md",
+      "size_bytes": 11635,
+      "sha256": "4a40e68a392572cf62f2eb677e3c4229d2b3b2577f7b2cb9f065d3f9f6ed5eaa",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_click",
+      "official_url": "https://github.com/pallets/click",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_click\\files\\e97e582caa17_test_testing.py",
+      "extension": ".py",
+      "size_bytes": 27828,
+      "sha256": "e97e582caa1782f0b29012958fd4a952b3517e635512444fccdcbd0729a50344",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_jinja",
+      "official_url": "https://github.com/pallets/jinja",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_jinja\\files\\a5d26539225e_test_async.py",
+      "extension": ".py",
+      "size_bytes": 23791,
+      "sha256": "a5d26539225e291a210af207e36c91f66ae55df89432c951f975752bfd329875",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_jinja",
+      "official_url": "https://github.com/pallets/jinja",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_jinja\\files\\d6929b0602fa_test_api.py",
+      "extension": ".py",
+      "size_bytes": 16861,
+      "sha256": "d6929b0602fa0ae0d824d26e9e38071a1db8a11c286e3478f61c44f53777879c",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_jinja",
+      "official_url": "https://github.com/pallets/jinja",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_jinja\\files\\761a7e53e794_test_core_tags.py",
+      "extension": ".py",
+      "size_bytes": 20567,
+      "sha256": "761a7e53e7945331c17a6a72f62666e573cdce7e1bd847fb4d363f3013c0eda8",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_jinja",
+      "official_url": "https://github.com/pallets/jinja",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_jinja\\files\\d62b0cf53172_sandbox.py",
+      "extension": ".py",
+      "size_bytes": 14942,
+      "sha256": "d62b0cf53172ba01780d839a9e186c227e42d1928c230564fcfa44a48066c03c",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_jinja",
+      "official_url": "https://github.com/pallets/jinja",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_jinja\\files\\eb3b9dcd6de6_test_ext.py",
+      "extension": ".py",
+      "size_bytes": 26300,
+      "sha256": "eb3b9dcd6de6fa39ca91fbb3ebf1b1b394417fc1f70558008f0f13c54ad98454",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_jinja",
+      "official_url": "https://github.com/pallets/jinja",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_jinja\\files\\54f212a12dc5_test_loader.py",
+      "extension": ".py",
+      "size_bytes": 15606,
+      "sha256": "54f212a12dc547c87f6270655db927bac8788bf9f1de43f5ff2bd1d3f80f593e",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_jinja",
+      "official_url": "https://github.com/pallets/jinja",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_jinja\\files\\b10f925a179c_test_filters.py",
+      "extension": ".py",
+      "size_bytes": 32741,
+      "sha256": "b10f925a179c5c52c4b0ef043e900a17ef184a1cbb4740431e541c61a221d580",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_jinja",
+      "official_url": "https://github.com/pallets/jinja",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_jinja\\files\\805fd7669666_loaders.py",
+      "extension": ".py",
+      "size_bytes": 23709,
+      "sha256": "805fd7669666d5e301a955d0502e58d6bba51bb1bf77b3f049117b8d07dfb96d",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_jinja",
+      "official_url": "https://github.com/pallets/jinja",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_jinja\\files\\d72be2f2e31a_bccache.py",
+      "extension": ".py",
+      "size_bytes": 13986,
+      "sha256": "d72be2f2e31a734ca2f099e08e6e4f1152939d97ccde72e418f5fbfba1d41ee7",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_jinja",
+      "official_url": "https://github.com/pallets/jinja",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_jinja\\files\\3e74564c5ee2_test_lexnparse.py",
+      "extension": ".py",
+      "size_bytes": 35458,
+      "sha256": "3e74564c5ee2d14998729c67201d036a1d89034a75f83995d024c46ba0375b1a",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_jinja",
+      "official_url": "https://github.com/pallets/jinja",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_jinja\\files\\b3f22fe9071e_parser.py",
+      "extension": ".py",
+      "size_bytes": 40095,
+      "sha256": "b3f22fe9071e83d6dadb401e747b6777399db83768d4e161c04a3ec404e25cf6",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_jinja",
+      "official_url": "https://github.com/pallets/jinja",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_jinja\\files\\a87ae5bb3365_utils.py",
+      "extension": ".py",
+      "size_bytes": 24080,
+      "sha256": "a87ae5bb3365aa9009cf3f55252a7721e7ed90c350d8ad58ebd9ee03340bbd3e",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_jinja",
+      "official_url": "https://github.com/pallets/jinja",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_jinja\\files\\67cf1d827792_idtracking.py",
+      "extension": ".py",
+      "size_bytes": 10490,
+      "sha256": "67cf1d827792f489021b4f8aa8d46d5f57a4f385bc5165fc0d4dec299b65bcef",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_jinja",
+      "official_url": "https://github.com/pallets/jinja",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_jinja\\files\\cc09c15d1d9b_compiler.py",
+      "extension": ".py",
+      "size_bytes": 73918,
+      "sha256": "cc09c15d1d9b981b226a1074c5b4ff49afb79ae459614178efcfb899adb1c8aa",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_jinja",
+      "official_url": "https://github.com/pallets/jinja",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_jinja\\files\\5c4e38b4a2e9_test_inheritance.py",
+      "extension": ".py",
+      "size_bytes": 13504,
+      "sha256": "5c4e38b4a2e951d399bc661abb0bf608fddcc0a3de83b16b78391ef9b8ab13d6",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_jinja",
+      "official_url": "https://github.com/pallets/jinja",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_jinja\\files\\31b30f0d9bf3_environment.py",
+      "extension": ".py",
+      "size_bytes": 60847,
+      "sha256": "31b30f0d9bf368eff55fe1a908f57d1a52f27ddf94ac9d37ade0351abc2f2b53",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_jinja",
+      "official_url": "https://github.com/pallets/jinja",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_jinja\\files\\623aff178464_ext.py",
+      "extension": ".py",
+      "size_bytes": 31109,
+      "sha256": "623aff178464ee9cfba4db495224f9948e1ec85996908abffa32352382a4b859",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_jinja",
+      "official_url": "https://github.com/pallets/jinja",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_jinja\\files\\98de7df7c5ec_test_regression.py",
+      "extension": ".py",
+      "size_bytes": 22902,
+      "sha256": "98de7df7c5ec257cb2366114191fc814ab6bd3f4c04187d0386e0298ba222428",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_jinja",
+      "official_url": "https://github.com/pallets/jinja",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_jinja\\files\\36cedcead16d_lexer.py",
+      "extension": ".py",
+      "size_bytes": 29687,
+      "sha256": "36cedcead16de1c53cd16c1b65aba2861599318fb36d9b99df791c98bb186017",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_jinja",
+      "official_url": "https://github.com/pallets/jinja",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_jinja\\files\\4710ac67c53b_filters.py",
+      "extension": ".py",
+      "size_bytes": 54599,
+      "sha256": "4710ac67c53b98a3a98182852379cd9b2a00a6e9cc957a6ac598e3767f45836f",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_jinja",
+      "official_url": "https://github.com/pallets/jinja",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_jinja\\files\\8decfec152c7_nodes.py",
+      "extension": ".py",
+      "size_bytes": 34189,
+      "sha256": "8decfec152c75d6a90b052edfe434c0049256efaf79ba1d0d786adc3dc74bf0e",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "pallets_jinja",
+      "official_url": "https://github.com/pallets/jinja",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\pallets_jinja\\files\\e245ee3a0248_runtime.py",
+      "extension": ".py",
+      "size_bytes": 34148,
+      "sha256": "e245ee3a0248a9ce883e89e04d079a7de232918bf8bfd50965212a4002301341",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "axios_axios",
+      "official_url": "https://github.com/axios/axios",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\axios_axios\\files\\561851164df4_AGENTS.md",
+      "extension": ".md",
+      "size_bytes": 15633,
+      "sha256": "561851164df41628cac86305ac182c31991699cb2d21037cfbdf134d975ea8fa",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "axios_axios",
+      "official_url": "https://github.com/axios/axios",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\axios_axios\\files\\4306abb4d621_api-reference.md",
+      "extension": ".md",
+      "size_bytes": 17096,
+      "sha256": "4306abb4d621f719a0cf98a12430146ed2f0d83a62b6a285f1725fb050fa43e5",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "axios_axios",
+      "official_url": "https://github.com/axios/axios",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\axios_axios\\files\\264883cbd22b_request-config.md",
+      "extension": ".md",
+      "size_bytes": 44236,
+      "sha256": "264883cbd22bc0540a160b505ac0eacd55a1ac7a1ff09987557df0ca257bae82",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "axios_axios",
+      "official_url": "https://github.com/axios/axios",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\axios_axios\\files\\99940663ed96_error-handling.md",
+      "extension": ".md",
+      "size_bytes": 18869,
+      "sha256": "99940663ed96fdaa96e1e9ef2100a3853d25479e8bea329f322c73843a6fbf27",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "axios_axios",
+      "official_url": "https://github.com/axios/axios",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\axios_axios\\files\\8c33f6c21ad2_release-branch.yml",
+      "extension": ".yml",
+      "size_bytes": 11396,
+      "sha256": "8c33f6c21ad2afe36afad123c646c6667fce79a4549238aadcab14be51e3ccfa",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "axios_axios",
+      "official_url": "https://github.com/axios/axios",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\axios_axios\\files\\e4a4888db76f_axios.test.js",
+      "extension": ".js",
+      "size_bytes": 20639,
+      "sha256": "e4a4888db76f68f3ed3181f1ee0affcabc2d3d1d46c009dd3937074d5379a390",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "axios_axios",
+      "official_url": "https://github.com/axios/axios",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\axios_axios\\files\\bdbd2671873d_error-handling.md",
+      "extension": ".md",
+      "size_bytes": 18768,
+      "sha256": "bdbd2671873da9bb20c2aa93d71251efc8f8a67760b9c75bb81b2c725196ebb9",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "axios_axios",
+      "official_url": "https://github.com/axios/axios",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\axios_axios\\files\\9a2ad59fe6e4_api-reference.md",
+      "extension": ".md",
+      "size_bytes": 14277,
+      "sha256": "9a2ad59fe6e449450d93167b804c900317ca65409c41be637bc498a043e29613",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "axios_axios",
+      "official_url": "https://github.com/axios/axios",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\axios_axios\\files\\1b05577da49c_fetch.js",
+      "extension": ".js",
+      "size_bytes": 40310,
+      "sha256": "1b05577da49cb0b496055681e111790299b67ac18d00c65e8d3420ca2e820ee5",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "axios_axios",
+      "official_url": "https://github.com/axios/axios",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\axios_axios\\files\\f745b1abc5d3_shouldBypassProxy.test.js",
+      "extension": ".js",
+      "size_bytes": 25576,
+      "sha256": "f745b1abc5d311deecb01b8ea079fb1061a645918c9317984e5876555aed5207",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "axios_axios",
+      "official_url": "https://github.com/axios/axios",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\axios_axios\\files\\b71ab3f20329_interceptors.md",
+      "extension": ".md",
+      "size_bytes": 10523,
+      "sha256": "b71ab3f20329536f3e38dad1c22de2374c960890a6a4980f0e0718811b77afc2",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "axios_axios",
+      "official_url": "https://github.com/axios/axios",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\axios_axios\\files\\8c942bd4e0b0_package-lock.json",
+      "extension": ".json",
+      "size_bytes": 38259,
+      "sha256": "8c942bd4e0b09bb78008917457d8eb109f45ced6e116dee0aac983e13d2d480a",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "axios_axios",
+      "official_url": "https://github.com/axios/axios",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\axios_axios\\files\\1d3aa88c960b_request-config.md",
+      "extension": ".md",
+      "size_bytes": 36204,
+      "sha256": "1d3aa88c960bbaa5514fee00ea0c5a20cedcafeef2fc0e833d67f4f4b7372b43",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "axios_axios",
+      "official_url": "https://github.com/axios/axios",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\axios_axios\\files\\a59bd7bcbbab_error-handling.md",
+      "extension": ".md",
+      "size_bytes": 21306,
+      "sha256": "a59bd7bcbbabbc85aeea1f320fcd138947a8d02182eb8bbbb1a46490c2c2b475",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "axios_axios",
+      "official_url": "https://github.com/axios/axios",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\axios_axios\\files\\026fb88e4cb5_header-methods.md",
+      "extension": ".md",
+      "size_bytes": 10042,
+      "sha256": "026fb88e4cb5c06b55e9872b931e62a5f08b1026b6392a451d1dd13782a8d5e9",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "axios_axios",
+      "official_url": "https://github.com/axios/axios",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\axios_axios\\files\\e8a04ca72351_request-config.md",
+      "extension": ".md",
+      "size_bytes": 37971,
+      "sha256": "e8a04ca7235190e069bd5843e41c4482a375c7dce5fcdb56c68ac8e23ddebf48",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "axios_axios",
+      "official_url": "https://github.com/axios/axios",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\axios_axios\\files\\7d45de67f61e_sponsors.json",
+      "extension": ".json",
+      "size_bytes": 206225,
+      "sha256": "7d45de67f61e8258fd2ae2a4e8f3e801e19c0c6b05f4ccfba005cc795e455217",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "axios_axios",
+      "official_url": "https://github.com/axios/axios",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\axios_axios\\files\\7bbc06fa1058_header-methods.md",
+      "extension": ".md",
+      "size_bytes": 10003,
+      "sha256": "7bbc06fa105854579468f2e5818ea7b1b879fbd80dd4b35d088a60b870a411a2",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "axios_axios",
+      "official_url": "https://github.com/axios/axios",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\axios_axios\\files\\6f199c62c8ea_prototypePollution.test.js",
+      "extension": ".js",
+      "size_bytes": 77092,
+      "sha256": "6f199c62c8ea02caac4f9e9c4fbc6826e3b1d48a2e270302d9ab05e8816c5361",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "axios_axios",
+      "official_url": "https://github.com/axios/axios",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\axios_axios\\files\\2051338fa4e0_xsrfCookieStore.browser.test.js",
+      "extension": ".js",
+      "size_bytes": 13178,
+      "sha256": "2051338fa4e0b0a0734a92f0ca2273e56b67dae997778c10033141db97ca4fc3",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "axios_axios",
+      "official_url": "https://github.com/axios/axios",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\axios_axios\\files\\644b7b35ab5c_Axios.js",
+      "extension": ".js",
+      "size_bytes": 11910,
+      "sha256": "644b7b35ab5caab8f53852a97e5555b6984fe25a30eb02c091c5218f7cb2e803",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "axios_axios",
+      "official_url": "https://github.com/axios/axios",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\axios_axios\\files\\646df03ae3c9_formBodyLengthCases.js",
+      "extension": ".js",
+      "size_bytes": 21802,
+      "sha256": "646df03ae3c93da3dffe360f5f8609e5bf95e52ffbf265c35825f6ad13e4b12c",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "axios_axios",
+      "official_url": "https://github.com/axios/axios",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\axios_axios\\files\\8dcf6ddc0bd3_AxiosError.test.js",
+      "extension": ".js",
+      "size_bytes": 76823,
+      "sha256": "8dcf6ddc0bd34e2908d4ef84c1bcef856f8a16563e1dbd2a7a30a4b37faf34ea",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "axios_axios",
+      "official_url": "https://github.com/axios/axios",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\axios_axios\\files\\1343bd4c22fb_client.html",
+      "extension": ".html",
+      "size_bytes": 14126,
+      "sha256": "1343bd4c22fb019c10a26cffa97d391c45dc21ed938cb68fc3f52cbb72e6b08b",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "axios_axios",
+      "official_url": "https://github.com/axios/axios",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\axios_axios\\files\\deb3a93b9929_security.md",
+      "extension": ".md",
+      "size_bytes": 11429,
+      "sha256": "deb3a93b9929c0694ca765030f1faba0620fe9f1ad95ef312120d91301f682c7",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "fastapi_fastapi",
+      "official_url": "https://github.com/fastapi/fastapi",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\fastapi_fastapi\\files\\ffba277b1cfa_test_union_body_discriminator_annotated.py",
+      "extension": ".py",
+      "size_bytes": 10359,
+      "sha256": "ffba277b1cfa89b2811469d6a2b8edb2683ce68e8ae3bc3b25a3dc7c189e08d4",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "fastapi_fastapi",
+      "official_url": "https://github.com/fastapi/fastapi",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\fastapi_fastapi\\files\\44f5de243a5b_first-steps.md",
+      "extension": ".md",
+      "size_bytes": 11019,
+      "sha256": "44f5de243a5b845b430533194cc3451c46d8ec54a25c33ec4ff80a7dfbf5d5d9",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "fastapi_fastapi",
+      "official_url": "https://github.com/fastapi/fastapi",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\fastapi_fastapi\\files\\bc637f608741_test_async_dependency_cleanup.py",
+      "extension": ".py",
+      "size_bytes": 17667,
+      "sha256": "bc637f6087412130615a7387cd84988765ace5111bbcba48f96b9d375794b69f",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "fastapi_fastapi",
+      "official_url": "https://github.com/fastapi/fastapi",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\fastapi_fastapi\\files\\b7b7a75d3abd_custom-response.md",
+      "extension": ".md",
+      "size_bytes": 13716,
+      "sha256": "b7b7a75d3abde5a37743b404a56b76bb1265e0c0eeb205e515250e00378d4758",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "fastapi_fastapi",
+      "official_url": "https://github.com/fastapi/fastapi",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\fastapi_fastapi\\files\\5147a94f84c6_docker.md",
+      "extension": ".md",
+      "size_bytes": 33528,
+      "sha256": "5147a94f84c6425416803e085d456c0884f6fba5441a94c651fdf62df7315c75",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "fastapi_fastapi",
+      "official_url": "https://github.com/fastapi/fastapi",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\fastapi_fastapi\\files\\6c7f71a8e372_translate.py",
+      "extension": ".py",
+      "size_bytes": 16996,
+      "sha256": "6c7f71a8e372e6810351f7c2f54cd08f8e72132b89748ab640820c4346a79a9a",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "fastapi_fastapi",
+      "official_url": "https://github.com/fastapi/fastapi",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\fastapi_fastapi\\files\\c4dfe00ea0f8_test_nullable_and_defaults.py",
+      "extension": ".py",
+      "size_bytes": 32234,
+      "sha256": "c4dfe00ea0f85d60c2972bfbccc3c929bb7a25e5e8f771c5f237f8935d36438b",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "fastapi_fastapi",
+      "official_url": "https://github.com/fastapi/fastapi",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\fastapi_fastapi\\files\\ec4e272f205f_oauth2-jwt.md",
+      "extension": ".md",
+      "size_bytes": 13188,
+      "sha256": "ec4e272f205f21f7117bf3f39fbf0f199bb9c98f9fa7ee553c343d2b78cb9e84",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "fastapi_fastapi",
+      "official_url": "https://github.com/fastapi/fastapi",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\fastapi_fastapi\\files\\7d06bf760a28_test_tuples.py",
+      "extension": ".py",
+      "size_bytes": 11030,
+      "sha256": "7d06bf760a28e423a0b99cbf42c985ffaab06349f19f9ded3bd1e4975291ed86",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "fastapi_fastapi",
+      "official_url": "https://github.com/fastapi/fastapi",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\fastapi_fastapi\\files\\535af84a9bad_sql-databases.md",
+      "extension": ".md",
+      "size_bytes": 18761,
+      "sha256": "535af84a9bad4c323320d5b7c6aaeb8afbda7396d11a347f72e3df79e02ec197",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "fastapi_fastapi",
+      "official_url": "https://github.com/fastapi/fastapi",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\fastapi_fastapi\\files\\c135897311cd_bigger-applications.md",
+      "extension": ".md",
+      "size_bytes": 19792,
+      "sha256": "c135897311cd97f3131a04dfb892bd51eed47d0c035ff3fc1beb1e8616cfe8a6",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "fastapi_fastapi",
+      "official_url": "https://github.com/fastapi/fastapi",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\fastapi_fastapi\\files\\3a35efe33e9f_query-params-str-validations.md",
+      "extension": ".md",
+      "size_bytes": 19835,
+      "sha256": "3a35efe33e9fe39afed6054f8ea530165cda621fa27caefdb8d08c4527ac5f54",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "fastapi_fastapi",
+      "official_url": "https://github.com/fastapi/fastapi",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\fastapi_fastapi\\files\\44c3b18af584_custom-docs-ui-assets.md",
+      "extension": ".md",
+      "size_bytes": 11995,
+      "sha256": "44c3b18af58443e85204645a7291b7103a389b046b5a56d417bf9c90476aef45",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "fastapi_fastapi",
+      "official_url": "https://github.com/fastapi/fastapi",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\fastapi_fastapi\\files\\670a0d54f9bc_settings.md",
+      "extension": ".md",
+      "size_bytes": 12810,
+      "sha256": "670a0d54f9bc510ecfe0e9b32c215045844480056e66666cc8dd16ad9605a954",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "fastapi_fastapi",
+      "official_url": "https://github.com/fastapi/fastapi",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\fastapi_fastapi\\files\\34ab89d3b02c_test_required_str.py",
+      "extension": ".py",
+      "size_bytes": 10642,
+      "sha256": "34ab89d3b02c0d586b42cd35f270adb0ce7421f172a0a6b184f0319ea07ef470",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "fastapi_fastapi",
+      "official_url": "https://github.com/fastapi/fastapi",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\fastapi_fastapi\\files\\7285573aaa70_openapi-callbacks.md",
+      "extension": ".md",
+      "size_bytes": 12945,
+      "sha256": "7285573aaa707ed244ae63afe368ae1f362aad0711595dddc0dcfba4b07c02b0",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "fastapi_fastapi",
+      "official_url": "https://github.com/fastapi/fastapi",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\fastapi_fastapi\\files\\c80954a1b43d_request-files.md",
+      "extension": ".md",
+      "size_bytes": 11066,
+      "sha256": "c80954a1b43dc5650199d4a052519132db39fc99d401507fea2964d4ad225366",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "fastapi_fastapi",
+      "official_url": "https://github.com/fastapi/fastapi",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\fastapi_fastapi\\files\\8ca197d609d2_index.md",
+      "extension": ".md",
+      "size_bytes": 16641,
+      "sha256": "8ca197d609d2352e1d17672ba5cbf5901252a80984e40db1ce8cb3328d6887cd",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "fastapi_fastapi",
+      "official_url": "https://github.com/fastapi/fastapi",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\fastapi_fastapi\\files\\172ebcb8da20_test_default_validation.py",
+      "extension": ".py",
+      "size_bytes": 11277,
+      "sha256": "172ebcb8da20ecbfce1d9c63d29389883cf9f5324beee282245237f05a577602",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "fastapi_fastapi",
+      "official_url": "https://github.com/fastapi/fastapi",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\fastapi_fastapi\\files\\bfa59a5025b5_utils.py",
+      "extension": ".py",
+      "size_bytes": 28864,
+      "sha256": "bfa59a5025b5318c65561006d5f0e305bdbd6f156f9c1a219d663f527a154b1d",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "fastapi_fastapi",
+      "official_url": "https://github.com/fastapi/fastapi",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\fastapi_fastapi\\files\\9071870eb6a9_index.md",
+      "extension": ".md",
+      "size_bytes": 39066,
+      "sha256": "9071870eb6a966d263396e4e1c03c23882c348f93797780fce4b025b6c96cc52",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "fastapi_fastapi",
+      "official_url": "https://github.com/fastapi/fastapi",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\fastapi_fastapi\\files\\49fb635273c4_test_optional_list.py",
+      "extension": ".py",
+      "size_bytes": 10103,
+      "sha256": "49fb635273c41feca88a7c416c730e61431bcefd4b7578934c6237a47028bdec",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "fastapi_fastapi",
+      "official_url": "https://github.com/fastapi/fastapi",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\fastapi_fastapi\\files\\a58691365e3d_path-params.md",
+      "extension": ".md",
+      "size_bytes": 14645,
+      "sha256": "a58691365e3de20470347626c9adb055bb6e5415110f0a33d3444710966dd5bf",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "fastapi_fastapi",
+      "official_url": "https://github.com/fastapi/fastapi",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\fastapi_fastapi\\files\\0bbd64def53c__llm-test.md",
+      "extension": ".md",
+      "size_bytes": 12995,
+      "sha256": "0bbd64def53caeb0b79afa1d06050a41f1629bbdc45450d1928790e08aba229a",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "fastapi_fastapi",
+      "official_url": "https://github.com/fastapi/fastapi",
+      "license": "MIT",
+      "path": "datasets\\raw\\phase21_6\\fastapi_fastapi\\files\\d9a19e2f93f3_path-params.md",
+      "extension": ".md",
+      "size_bytes": 14358,
+      "sha256": "d9a19e2f93f35a1bc72f97420aec2a787b328bb5cfd6ec9cd5a4abcd4227d07e",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "encode_httpx",
+      "official_url": "https://github.com/encode/httpx",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\encode_httpx\\files\\fdbd23682e9e_clients.md",
+      "extension": ".md",
+      "size_bytes": 11456,
+      "sha256": "fdbd23682e9e97b4b7362a45ce6e452980ccd529940ee3f8766f2b81858371d0",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "encode_httpx",
+      "official_url": "https://github.com/encode/httpx",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\encode_httpx\\files\\57a6010928be_CHANGELOG.md",
+      "extension": ".md",
+      "size_bytes": 53291,
+      "sha256": "57a6010928be5dc3a4b18a51a1c9a9c01ae6aafd4db3a1c57a9ba8dbde2cdd5d",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "encode_httpx",
+      "official_url": "https://github.com/encode/httpx",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\encode_httpx\\files\\bdad596b09f0_test_auth.py",
+      "extension": ".py",
+      "size_bytes": 11524,
+      "sha256": "bdad596b09f02461a2814e70c02abdb98dc77e475f3b01bdbe8ec7a98c780b3c",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "encode_httpx",
+      "official_url": "https://github.com/encode/httpx",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\encode_httpx\\files\\af118b075a5b__models.py",
+      "extension": ".py",
+      "size_bytes": 44697,
+      "sha256": "af118b075a5bcece608acbc989b221703935cbea128a4a98ca21a23ff3e860ac",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "encode_httpx",
+      "official_url": "https://github.com/encode/httpx",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\encode_httpx\\files\\640987e3b38d__urlparse.py",
+      "extension": ".py",
+      "size_bytes": 18546,
+      "sha256": "640987e3b38d7e4c6bae3f8f3d88467a21e36fa0232824be00d58837838bfca6",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "encode_httpx",
+      "official_url": "https://github.com/encode/httpx",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\encode_httpx\\files\\60f0aac5d3c7__auth.py",
+      "extension": ".py",
+      "size_bytes": 11907,
+      "sha256": "60f0aac5d3c7b9b60c0f5a2bc284636e284a4b1e0f65c0028567dc98841f580b",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "encode_httpx",
+      "official_url": "https://github.com/encode/httpx",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\encode_httpx\\files\\ed717b3ac00d__client.py",
+      "extension": ".py",
+      "size_bytes": 65713,
+      "sha256": "ed717b3ac00debb48d089daeb4dd7fbaf47cb5642ebc4a6e76f3a2fc6cfc0f70",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "encode_httpx",
+      "official_url": "https://github.com/encode/httpx",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\encode_httpx\\files\\c911c7def119_quickstart.md",
+      "extension": ".md",
+      "size_bytes": 14706,
+      "sha256": "c911c7def119041a4ad2b436548eacc00a825ee5cb5c234b85a8e04c8da64811",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "encode_httpx",
+      "official_url": "https://github.com/encode/httpx",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\encode_httpx\\files\\aff660b388c8__api.py",
+      "extension": ".py",
+      "size_bytes": 11743,
+      "sha256": "aff660b388c8a5c3c92ea2b975b6d26b2aa8fe254c2856b164277ea0e1f12c4b",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "encode_httpx",
+      "official_url": "https://github.com/encode/httpx",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\encode_httpx\\files\\dfa729dd5e90_test_url.py",
+      "extension": ".py",
+      "size_bytes": 26566,
+      "sha256": "dfa729dd5e906af8de38b67a14ef00bde2c2013f3700364ab4d075136a9bd859",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "encode_httpx",
+      "official_url": "https://github.com/encode/httpx",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\encode_httpx\\files\\a9ef05964015__urls.py",
+      "extension": ".py",
+      "size_bytes": 21550,
+      "sha256": "a9ef05964015f9499a66e55cd0c4e1e0ae7a51f93cd9a1fe9e007d793edb7981",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "encode_httpx",
+      "official_url": "https://github.com/encode/httpx",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\encode_httpx\\files\\55648dd15c55_transports.md",
+      "extension": ".md",
+      "size_bytes": 14201,
+      "sha256": "55648dd15c551f151f538aa79c8d2934bb581528d85bcc0fe3d810ac4a5ca382",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "encode_httpx",
+      "official_url": "https://github.com/encode/httpx",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\encode_httpx\\files\\a74757f08d0d__decoders.py",
+      "extension": ".py",
+      "size_bytes": 12041,
+      "sha256": "a74757f08d0d1077b1b37506a784ac66eb62321b17aeb5a5ebe1a7a956f488a3",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "encode_httpx",
+      "official_url": "https://github.com/encode/httpx",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\encode_httpx\\files\\0a0f4631a6e2__main.py",
+      "extension": ".py",
+      "size_bytes": 15626,
+      "sha256": "0a0f4631a6e24d3fecc1a0df5202118ad4b0c4b44c4b05033a6ecb7521aa940e",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "encode_httpx",
+      "official_url": "https://github.com/encode/httpx",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\encode_httpx\\files\\4fe79797ee12_test_client.py",
+      "extension": ".py",
+      "size_bytes": 14998,
+      "sha256": "4fe79797ee121e38ecb4f27d2c41c136a34a42c36a7dd39e78a349727218d2f4",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "encode_httpx",
+      "official_url": "https://github.com/encode/httpx",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\encode_httpx\\files\\b38b824378ae_test_async_client.py",
+      "extension": ".py",
+      "size_bytes": 11670,
+      "sha256": "b38b824378aed908f83f26fe0c5164e57a02f60bf1bd48fc63f2096efeda32ad",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "encode_httpx",
+      "official_url": "https://github.com/encode/httpx",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\encode_httpx\\files\\9f2f3cfad8a7_test_decoders.py",
+      "extension": ".py",
+      "size_bytes": 10307,
+      "sha256": "9f2f3cfad8a7baf4e1bb3aaf4187e278f98fc552af5b38eaad1f7fb35cfe0db4",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "encode_httpx",
+      "official_url": "https://github.com/encode/httpx",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\encode_httpx\\files\\31039137aa3b_test_multipart.py",
+      "extension": ".py",
+      "size_bytes": 17076,
+      "sha256": "31039137aa3bed048ec704b70df8c98086ebe94b74aa565e17dfcc6debe2281c",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "encode_httpx",
+      "official_url": "https://github.com/encode/httpx",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\encode_httpx\\files\\bfb106716ce3_default.py",
+      "extension": ".py",
+      "size_bytes": 13984,
+      "sha256": "bfb106716ce33f4c29583cc1e43803109a9dba532613ec4f6fe2cd09e7c022e3",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "encode_httpx",
+      "official_url": "https://github.com/encode/httpx",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\encode_httpx\\files\\78445dabaf1e_whatwg.json",
+      "extension": ".json",
+      "size_bytes": 208844,
+      "sha256": "78445dabaf1e28b3962881843c6c33f76f8c5e8f4f712e0b247711b0c039ef31",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "encode_httpx",
+      "official_url": "https://github.com/encode/httpx",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\encode_httpx\\files\\8bc046610e0f_test_responses.py",
+      "extension": ".py",
+      "size_bytes": 30337,
+      "sha256": "8bc046610e0faa1c4531c4d2006bfc87c5ba2aaecf82b135413e64eb86712de3",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "encode_httpx",
+      "official_url": "https://github.com/encode/httpx",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\encode_httpx\\files\\6f33382abd2e_test_redirects.py",
+      "extension": ".py",
+      "size_bytes": 17482,
+      "sha256": "6f33382abd2ecff7d92e0842a2540863d00e28c658fe7813e7d76f70aa5d99dd",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "encode_httpx",
+      "official_url": "https://github.com/encode/httpx",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\encode_httpx\\files\\04e6def8a779_test_content.py",
+      "extension": ".py",
+      "size_bytes": 17315,
+      "sha256": "04e6def8a779acf2111826bbc10e3fdbd1ec2b51191d0be001b76dd3f2cd14eb",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    },
+    {
+      "repo_id": "encode_httpx",
+      "official_url": "https://github.com/encode/httpx",
+      "license": "BSD-3-Clause",
+      "path": "datasets\\raw\\phase21_6\\encode_httpx\\files\\428600a96647_test_auth.py",
+      "extension": ".py",
+      "size_bytes": 25250,
+      "sha256": "428600a96647081d2e331d075bdeef93a6a2cf3fa02211e2b7c93d598764c390",
+      "acquired_utc": "2026-12-29T15:54:06.277824+00:00"
+    }
+  ]
+}

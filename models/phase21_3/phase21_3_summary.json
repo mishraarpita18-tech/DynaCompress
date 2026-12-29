@@ -1,0 +1,68 @@
+{
+  "schema_version": "21.3",
+  "timestamp_utc": "2026-12-29T15:43:33.151828+00:00",
+  "total_manifest_files": 527,
+  "features_extracted": 527,
+  "features_failed": 0,
+  "feature_extraction_time_s": 14.23,
+  "benchmark_profile": "full_18",
+  "warmup_runs": 1,
+  "measured_runs": 2,
+  "total_benchmark_observations": 9486,
+  "verified_sha256_observations": 9486,
+  "failed_benchmark_runs": 0,
+  "unique_benchmarked_files": 527,
+  "benchmark_runtime_s": 3567.87,
+  "partition_unique_files": {
+    "train": 337,
+    "val": 100,
+    "test": 90
+  },
+  "partition_observations": {
+    "test": 1620,
+    "train": 6066,
+    "val": 1800
+  },
+  "codec_distribution": {
+    "brotli": 2108,
+    "bz2": 1581,
+    "gzip": 1581,
+    "lzma": 1581,
+    "zstd": 2635
+  },
+  "repo_distribution": {
+    "apache_parquet_testing": 80,
+    "jquery_jquery": 90,
+    "pallets_flask": 90,
+    "psf_requests": 67,
+    "twbs_bootstrap": 100,
+    "vega_datasets": 100
+  },
+  "extension_distribution": {
+    ".css": 19,
+    ".csv": 22,
+    ".html": 34,
+    ".js": 115,
+    ".json": 50,
+    ".md": 48,
+    ".parquet": 66,
+    ".py": 107,
+    ".svg": 6,
+    ".toml": 10,
+    ".txt": 10,
+    ".yaml": 7,
+    ".yml": 33
+  },
+  "size_distribution": {
+    "large_1-10MB": 7,
+    "medium_100KB-1MB": 28,
+    "small_10-100KB": 85,
+    "tiny_<10KB": 406,
+    "very_large_>10MB": 1
+  },
+  "artifacts": {
+    "features_csv": "datasets\\processed\\phase21_3_features.csv",
+    "benchmarks_jsonl": "datasets\\metadata\\benchmarks\\phase21_3_benchmarks.jsonl",
+    "failures_jsonl": "datasets\\metadata\\benchmarks\\phase21_3_failures.jsonl"
+  }
+}
